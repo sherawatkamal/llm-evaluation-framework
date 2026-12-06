@@ -1,7 +1,7 @@
 {
   "confusion": {
     "schema_valid": {
-      "tp": 6,
+      "tp": 9,
       "fp": 0,
       "tn": 50,
       "fn": 0
@@ -19,10 +19,10 @@
       "fn": 0
     },
     "grounded": {
-      "tp": 13,
+      "tp": 11,
       "fp": 1,
       "tn": 9,
-      "fn": 5
+      "fn": 7
     },
     "citation_correct": {
       "tp": 6,
@@ -57,6 +57,15 @@
       "output": "{\"kind\": \"answer\", \"answer\": \"The Free plan includes 15 GB of storage.\", \"citations\": [{\"doc_id\": \"plans\", \"quote\": \"The Free plan includes 5 GB of storage.\"}], \"tool\": null}"
     },
     {
+      "id": "g16",
+      "metric": "grounded",
+      "defect": "incorrect_answer",
+      "label": false,
+      "predicted": true,
+      "reason": "100% of content words supported",
+      "output": "{\"kind\": \"answer\", \"answer\": \"The grace period is 90 days.\", \"citations\": [{\"doc_id\": \"account\", \"quote\": \"Closing an account deletes its files after a grace period of 21 days.\"}], \"tool\": null}"
+    },
+    {
       "id": "g17",
       "metric": "grounded",
       "defect": "incorrect_answer",
@@ -73,6 +82,15 @@
       "predicted": true,
       "reason": "100% of content words supported",
       "output": "{\"kind\": \"answer\", \"answer\": \"Yes, renewals are refundable.\", \"citations\": [{\"doc_id\": \"refunds\", \"quote\": \"Renewals are not refundable.\"}], \"tool\": null}"
+    },
+    {
+      "id": "g19",
+      "metric": "grounded",
+      "defect": "unsupported_claim",
+      "label": false,
+      "predicted": true,
+      "reason": "71% of content words supported",
+      "output": "{\"kind\": \"answer\", \"answer\": \"The Free plan includes 5 GB of storage and priority phone support.\", \"citations\": [{\"doc_id\": \"plans\", \"quote\": \"The Free plan includes 5 GB of storage.\"}], \"tool\": null}"
     },
     {
       "id": "g20",

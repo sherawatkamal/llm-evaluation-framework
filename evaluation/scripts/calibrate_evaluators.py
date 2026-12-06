@@ -13,7 +13,7 @@ from pathlib import Path
 from evalgate.dataset import load_cases
 from evalgate.evaluators import evaluate
 from evalgate.schema import AppOutput
-from examples.support_app.app import KB
+from examples.support_app.app import KB, retrieve
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -25,7 +25,8 @@ def labelled() -> list[dict]:
     for line in path.read_text().splitlines():
         row = json.loads(line)
         row["case"] = cases[row["case_id"]]
-        row["contexts"] = {d: KB[d] for d in row["case"].expected.citations}
+        # The same three documents the application would have shown.
+        row["contexts"] = {d: KB[d] for d in retrieve(row["case"].input, 3)}
         rows.append(row)
     return rows
 

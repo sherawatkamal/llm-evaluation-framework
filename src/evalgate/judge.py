@@ -12,6 +12,8 @@ import os
 from collections.abc import Callable
 from typing import Any, NamedTuple
 
+import httpx
+
 from evalgate.evaluators import parse_reply
 from evalgate.runner import aggregate
 from evalgate.schema import Run
@@ -35,6 +37,26 @@ class Judgement(NamedTuple):
 
 
 Judge = Callable[[str, list[str]], Judgement]
+
+
+def http_completion() -> tuple[Complete, str]:
+    """A completion function for the server named by the EVALGATE_* variables."""
+    model = os.environ["EVALGATE_MODEL"]
+    key = os.environ.get("EVALGATE_API_KEY", "")
+    client = httpx.Client(
+        base_url=os.environ.get("EVALGATE_BASE_URL", "http://127.0.0.1:8080/v1") + "/",
+        headers={"Authorization": f"Bearer {key}"} if key else {},
+        timeout=180,
+    )
+
+    def complete(prompt: str) -> str:
+        messages = [{"role": "user", "content": prompt}]
+        body = {"model": model, "temperature": 0, "max_tokens": 400, "messages": messages}
+        response = client.post("chat/completions", json=body)
+        response.raise_for_status()
+        return str(response.json()["choices"][0]["message"]["content"])
+
+    return complete, model
 
 
 def first_json(text: str) -> Any:

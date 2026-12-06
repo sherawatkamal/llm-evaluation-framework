@@ -1,7 +1,15 @@
 import pytest
 
 from conftest import make_run
-from evalgate.gate import GateConfig, GateError, compare, load_config, paired_interval, to_markdown
+from evalgate.gate import (
+    GateConfig,
+    GateError,
+    compare,
+    load_config,
+    paired_interval,
+    sign_test,
+    to_markdown,
+)
 
 
 def gate(metric="task_success", **rule) -> GateConfig:
@@ -49,6 +57,38 @@ def test_lower_is_better_and_relative_tolerance():
     rule = {"metric": "latency_p50_s", "direction": "lower"}
     assert compare(baseline, slower, gate(**rule, max_regression_pct=50)).status == "pass"
     assert compare(baseline, slower, gate(**rule, max_regression_pct=30)).status == "fail"
+
+
+def test_sign_test_matches_known_values():
+    assert sign_test(0, 0) == 1
+    assert sign_test(3, 0) == 0.125
+    assert sign_test(5, 0) == 0.03125
+    assert sign_test(5, 1) == pytest.approx(7 / 64)
+
+
+def test_significance_needs_binary_scores():
+    run = make_run([1, 1])
+    rule = {"direction": "lower", "max_regression": 0, "require_significance": True}
+    with pytest.raises(GateError, match="pass/fail"):
+        compare(run, run, gate("mean_input_tokens", **rule))
+
+
+def test_offsetting_changes_cannot_hide_broken_cases():
+    baseline, candidate = make_run([1, 0] * 10), make_run([0, 1] * 10)
+    rules = {"task_success": {"max_regression": 0}}
+    assert compare(baseline, candidate, GateConfig(metrics=rules)).status == "pass"
+    strict = GateConfig(metrics=rules, max_broken_cases=9)
+    assert compare(baseline, candidate, strict).status == "fail"
+
+
+def test_missing_usage_is_a_failure_even_if_the_average_improves():
+    baseline, candidate = make_run([1, 1]), make_run([1, 1])
+    baseline.results[1].output.input_tokens = 1000
+    candidate.results[1].output.input_tokens = None
+    config = gate("mean_input_tokens", direction="lower", max_regression_pct=25)
+    finding = compare(baseline, candidate, config).findings[0]
+    assert finding.status == "fail"
+    assert "no value for 1 cases" in finding.reason
 
 
 def test_token_growth_uses_paired_values():

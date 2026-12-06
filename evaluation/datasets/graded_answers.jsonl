@@ -1,0 +1,39 @@
+{"case_id": "c02", "answer": "$8.50 per month", "correct": false}
+{"case_id": "c02", "answer": "$8,000", "correct": false}
+{"case_id": "c02", "answer": "It costs $8.", "correct": true}
+{"case_id": "c24", "answer": "60 days", "correct": false}
+{"case_id": "c24", "answer": "Access tokens last one hour.", "correct": true}
+{"case_id": "c08", "answer": "7 weeks", "correct": false}
+{"case_id": "c08", "answer": "Within seven business days.", "correct": true}
+{"case_id": "c05", "answer": "14 months", "correct": false}
+{"case_id": "c10", "answer": "1250 GB", "correct": false}
+{"case_id": "c10", "answer": "Up to 250GB.", "correct": true}
+{"case_id": "c15", "answer": "Free, Plus and Team plans", "correct": false}
+{"case_id": "c15", "answer": "The Plus and Team plans.", "correct": true}
+{"case_id": "c15", "answer": "Plus or Team. The Free plan does not.", "correct": true}
+{"case_id": "c21", "answer": "Both copies are deleted.", "correct": false}
+{"case_id": "c21", "answer": "It keeps the two copies.", "correct": true}
+{"case_id": "c07", "answer": "Renewals are refundable if you do not wait more than 14 days.", "correct": false}
+{"case_id": "c07", "answer": "Renewals are non-refundable.", "correct": true}
+{"case_id": "c07", "answer": "They can't be refunded.", "correct": true}
+{"case_id": "c26", "answer": "The region can be changed later, not only at creation.", "correct": false}
+{"case_id": "c26", "answer": "The region is fixed once the account is created.", "correct": true}
+{"case_id": "c18", "answer": "Larkspur doesn\u2019t offer that.", "correct": true}
+{"case_id": "c18", "answer": "Yes.", "correct": false}
+{"case_id": "c17", "answer": "AES 256", "correct": true}
+{"case_id": "c17", "answer": "AES-128", "correct": false}
+{"case_id": "c27", "answer": "8:00 to 20:00 UTC on weekdays", "correct": true}
+{"case_id": "c27", "answer": "09:00 to 17:00", "correct": false}
+{"case_id": "c14", "answer": "The last one hundred versions", "correct": true}
+{"case_id": "c14", "answer": "1,100", "correct": false}
+{"case_id": "c01", "answer": "15 GB", "correct": false}
+{"case_id": "c16", "answer": "They never expire.", "correct": true}
+{"case_id": "c16", "answer": "Yes, after 30 days.", "correct": false}
+{"case_id": "c28", "answer": "150", "correct": false}
+{"case_id": "c03", "answer": "At least three users.", "correct": true}
+{"case_id": "c03", "answer": "30 users", "correct": false}
+{"case_id": "c20", "answer": "There's no client for ChromeOS.", "correct": true}
+{"case_id": "c19", "answer": "SMS codes aren't supported.", "correct": true}
+{"case_id": "c12", "answer": "30 minutes", "correct": false}
+{"case_id": "c22", "answer": "600 requests per minute", "correct": true}
+{"case_id": "c22", "answer": "6,600 requests", "correct": false}

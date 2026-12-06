@@ -5,8 +5,8 @@
  "app_config": {
   "fault": "degraded_prompt"
  },
- "dataset_sha256": "0cbff351e2c4adde89ec1e6fcb49b80b3b22a40f9abdfef9dee91e2c3d315499",
- "created": "2026-12-06T21:54:42+00:00",
+ "dataset_sha256": "80065da50b89b8f3518d77ff11c7fd18751e2f144f76c847a0720528322f659e",
+ "created": "2026-12-06T22:02:45+00:00",
  "environment": {
   "python": "3.12.5",
   "platform": "macOS-27.2.1-arm64-arm-64bit"
@@ -27,7 +27,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.875000639818609e-05,
+   "latency_s": 8.458399679511786e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -63,7 +63,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 9.887499618344009e-05,
+   "latency_s": 9.312501060776412e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -99,7 +99,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 9.620799391996115e-05,
+   "latency_s": 9.795799269340932e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -135,7 +135,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.745799328200519e-05,
+   "latency_s": 6.44999963697046e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -171,7 +171,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 9.575000149197876e-05,
+   "latency_s": 9.520800085738301e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -207,7 +207,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.829099195078015e-05,
+   "latency_s": 7.666600868105888e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -243,7 +243,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.195800960995257e-05,
+   "latency_s": 5.9958998463116586e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -279,7 +279,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.18330086581409e-05,
+   "latency_s": 5.94589946558699e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -315,7 +315,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.487500261049718e-05,
+   "latency_s": 7.795900455676019e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -351,7 +351,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.712500519119203e-05,
+   "latency_s": 7.687500328756869e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -387,7 +387,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.812499486841261e-05,
+   "latency_s": 6.404099985957146e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -423,7 +423,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.516700472682714e-05,
+   "latency_s": 8.012499893084168e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -459,7 +459,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 9.166600648313761e-05,
+   "latency_s": 8.595900726504624e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -495,7 +495,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.795799708925188e-05,
+   "latency_s": 6.587499228771776e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -531,7 +531,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.433300197590142e-05,
+   "latency_s": 7.399999594781548e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -567,7 +567,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.654199725948274e-05,
+   "latency_s": 7.504099630750716e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -603,7 +603,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.175000791903585e-05,
+   "latency_s": 7.004098733887076e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -639,7 +639,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.087500464171171e-05,
+   "latency_s": 7.745900074951351e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -675,7 +675,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.858300523366779e-05,
+   "latency_s": 7.6374999480322e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 1.0,
@@ -688,10 +688,10 @@
     "tool_correct": null
    },
    "reasons": {
-    "task_success": "missing facts: [['^\\\\W*no\\\\b', '\\\\bnot\\\\b', \"n't\\\\b\", '\\\\bnever\\\\b', '\\\\bcannot\\\\b', 'there is no\\\\b']]",
+    "task_success": "missing facts: [['^\\\\W*no\\\\b', \"(not|n't) (support|avail|possible|offer|work)\", 'cannot', \"can't\"]]",
     "behavior_match": "expected answer, got answer",
     "schema_valid": "matches the output contract",
-    "correct": "missing facts: [['^\\\\W*no\\\\b', '\\\\bnot\\\\b', \"n't\\\\b\", '\\\\bnever\\\\b', '\\\\bcannot\\\\b', 'there is no\\\\b']]",
+    "correct": "missing facts: [['^\\\\W*no\\\\b', \"(not|n't) (support|avail|possible|offer|work)\", 'cannot', \"can't\"]]",
     "citation_correct": "quotes verified",
     "grounded": "100% of content words supported"
    }
@@ -711,7 +711,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.466699414886534e-05,
+   "latency_s": 6.183299410622567e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -747,7 +747,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.520799747202545e-05,
+   "latency_s": 8.183300087694079e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -783,7 +783,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.237500151153654e-05,
+   "latency_s": 8.379100472666323e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -819,7 +819,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.095901284832507e-05,
+   "latency_s": 7.329200161620975e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -855,7 +855,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.779198884032667e-05,
+   "latency_s": 6.466699414886534e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 1.0,
@@ -868,10 +868,10 @@
     "tool_correct": null
    },
    "reasons": {
-    "task_success": "missing facts: [['\\\\b60\\\\b', 'one hour', '1 hour']]",
+    "task_success": "missing facts: [['(?<![\\\\d.,])60[ -]min', '\\\\b(one|an|1) hour', 'sixty minutes']]",
     "behavior_match": "expected answer, got answer",
     "schema_valid": "matches the output contract",
-    "correct": "missing facts: [['\\\\b60\\\\b', 'one hour', '1 hour']]",
+    "correct": "missing facts: [['(?<![\\\\d.,])60[ -]min', '\\\\b(one|an|1) hour', 'sixty minutes']]",
     "citation_correct": "quotes verified",
     "grounded": "100% of content words supported"
    }
@@ -891,7 +891,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.40840075397864e-05,
+   "latency_s": 8.216699643526226e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -927,7 +927,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.041599357966334e-05,
+   "latency_s": 8.112499199341983e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -963,7 +963,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.741700053680688e-05,
+   "latency_s": 6.249999569263309e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -999,7 +999,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.254199929069728e-05,
+   "latency_s": 8.454199996776879e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1035,7 +1035,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.108299516607076e-05,
+   "latency_s": 8.166600309778005e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1071,7 +1071,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.054199184291065e-05,
+   "latency_s": 6.587500683963299e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1107,7 +1107,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.62919953558594e-05,
+   "latency_s": 7.691700011491776e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 0.0,
@@ -1142,7 +1142,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.237499812617898e-05,
+   "latency_s": 7.666699821129441e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 0.0,
@@ -1177,7 +1177,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 9.220799256581813e-05,
+   "latency_s": 9.787500312086195e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 0.0,
@@ -1212,7 +1212,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.083299326244742e-05,
+   "latency_s": 6.999999459367245e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 0.0,
@@ -1247,7 +1247,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.379100134130567e-05,
+   "latency_s": 7.179200474638492e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 0.0,
@@ -1282,7 +1282,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.19589991401881e-05,
+   "latency_s": 5.887499719392508e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1317,7 +1317,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 5.300001066643745e-05,
+   "latency_s": 5.08330122102052e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1352,7 +1352,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 5.166701157577336e-05,
+   "latency_s": 5.054099892731756e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1387,7 +1387,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.42079976387322e-05,
+   "latency_s": 6.462499732151628e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 0.0,
@@ -1422,7 +1422,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 5.874999624211341e-05,
+   "latency_s": 5.3957992349751294e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1457,7 +1457,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.1791998986154795e-05,
+   "latency_s": 1.1124997399747372e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1492,7 +1492,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.4542005374096334e-05,
+   "latency_s": 1.4042001566849649e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1527,7 +1527,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.504199462942779e-05,
+   "latency_s": 1.5124998753890395e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1562,7 +1562,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.4332996215671301e-05,
+   "latency_s": 1.4083998394198716e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1597,7 +1597,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 2.241700713057071e-05,
+   "latency_s": 1.7541999113745987e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1632,7 +1632,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 2.0499996026046574e-05,
+   "latency_s": 1.7790996935218573e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1667,7 +1667,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 2.28749995585531e-05,
+   "latency_s": 2.187499194405973e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1702,7 +1702,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.912500010803342e-05,
+   "latency_s": 1.8749997252598405e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1737,7 +1737,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.1541997082531452e-05,
+   "latency_s": 1.1333002476021647e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1772,7 +1772,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.129199517890811e-05,
+   "latency_s": 1.0957999620586634e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1807,7 +1807,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.3790995581075549e-05,
+   "latency_s": 1.3500000932253897e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1842,7 +1842,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.5332989278249443e-05,
+   "latency_s": 1.4625009498558939e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1877,7 +1877,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.266699685715139e-05,
+   "latency_s": 7.108300633262843e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 0.0,
@@ -1912,7 +1912,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.650000043213367e-05,
+   "latency_s": 7.583299884572625e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 0.0,
@@ -1947,7 +1947,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 5.791599687654525e-05,
+   "latency_s": 5.691699334420264e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 0.0,
@@ -1982,7 +1982,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.195899135898799e-05,
+   "latency_s": 8.191699453163892e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 0.0,
@@ -2017,7 +2017,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.849999772384763e-05,
+   "latency_s": 6.837499677203596e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 0.0,
@@ -2052,7 +2052,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 9.237499034497887e-05,
+   "latency_s": 9.695799963083118e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 0.0,
@@ -2087,7 +2087,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 9.375000081490725e-05,
+   "latency_s": 8.070800686255097e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 0.0,
@@ -2122,7 +2122,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.070800686255097e-05,
+   "latency_s": 7.554198964498937e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 0.0,
@@ -2154,7 +2154,7 @@
   "refusal_correct": 0.0,
   "tool_correct": 1.0,
   "error_rate": 0.0,
-  "latency_p50_s": 7.252099749166518e-05
+  "latency_p50_s": 7.05619968357496e-05
  },
  "counts": {
   "task_success": 60,

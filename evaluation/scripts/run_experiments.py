@@ -1,10 +1,10 @@
 """Experiments on the gate itself.
 
 offline    inject each fault into the deterministic application
-llm        the same faults with a real model at temperature 0
-noise      identical configurations sampled with different seeds: every alarm is false
+llm        sample a real model at temperature 0.7: six unchanged runs, where every alarm is
+           false, and one run per fault
 judge      compare the model judge with labelled outputs
-summarize  recompute every table and plot from saved runs, without model calls
+summarize  recompute every number from saved runs, without model calls
 """
 
 from __future__ import annotations
@@ -16,20 +16,27 @@ import os
 import sys
 from pathlib import Path
 
-import httpx
 from calibrate_evaluators import labelled
 
 from evalgate import runner
+from evalgate.dataset import load_cases
 from evalgate.evaluators import grounded, parse_reply
 from evalgate.gate import GateConfig, compare, load_config
-from evalgate.judge import build_judge
+from evalgate.judge import build_judge, http_completion
 from evalgate.schema import AppOutput, Run
 
 ROOT = Path(__file__).resolve().parents[2]
 DATASET = ROOT / "evaluation/datasets/support_cases.jsonl"
 RUNS = ROOT / "evaluation/results/runs"
 RESULTS = ROOT / "evaluation/results"
-FAULTS = ("none", "reduced_retrieval", "no_citations", "wrong_tool", "degraded_prompt")
+FAULTS = (
+    "none",
+    "shallow_retrieval",
+    "inverted_retrieval",
+    "no_citations",
+    "wrong_tool",
+    "degraded_prompt",
+)
 SEEDS = range(1, 7)
 APP = "examples.support_app.app"
 
@@ -42,23 +49,8 @@ def record(name: str, factory: str, **config: object) -> None:
     print(name, {k: round(v, 3) for k, v in run.metrics.items()}, flush=True)
 
 
-def complete(prompt: str) -> str:
-    response = httpx.post(
-        os.environ.get("EVALGATE_BASE_URL", "http://127.0.0.1:8080/v1") + "/chat/completions",
-        json={
-            "model": os.environ["EVALGATE_MODEL"],
-            "temperature": 0,
-            "max_tokens": 400,
-            "messages": [{"role": "user", "content": prompt}],
-        },
-        timeout=180,
-    )
-    response.raise_for_status()
-    return str(response.json()["choices"][0]["message"]["content"])
-
-
 def run_judge() -> None:
-    judge = build_judge(complete, os.environ["EVALGATE_MODEL"])
+    judge = build_judge(*http_completion())
     rows = []
     for row in labelled():
         if "grounded" not in row["verdicts"]:
@@ -115,48 +107,64 @@ def summarize() -> None:
     def load(name: str) -> Run:
         return runner.load_run(RUNS / f"{name}.json")
 
+    cases = load_cases(DATASET)[0]
     out: dict[str, object] = {}
-    for kind, gates in (("offline", "gates.yaml"), ("llm", "gates.llm.yaml")):
-        config = quality_only(load_config(ROOT / gates))
-        baseline = load(f"{kind}-none")
-        table = []
-        for fault in FAULTS[1:]:
-            candidate = load(f"{kind}-{fault}")
-            verdict = compare(baseline, candidate, config)
-            table.append(
-                {
-                    "fault": fault,
-                    "status": verdict.status,
-                    "task_success": candidate.metrics["task_success"],
-                    "failed_metrics": [f.metric for f in verdict.findings if f.status == "fail"],
-                    "warned_metrics": [f.metric for f in verdict.findings if f.status == "warn"],
-                    "newly_failing": len(verdict.broken),
-                }
-            )
-        out[kind] = {"baseline": baseline.metrics, "faults": table}
+    config = load_config(ROOT / "gates.yaml")
+    baseline = runner.rescore(load("offline-none"), cases)
+    table = []
+    for fault in FAULTS[1:]:
+        candidate = runner.rescore(load(f"offline-{fault}"), cases)
+        verdict = compare(baseline, candidate, config)
+        table.append(
+            {
+                "fault": fault,
+                "status": verdict.status,
+                "task_success": candidate.metrics["task_success"],
+                "failed_metrics": [f.metric for f in verdict.findings if f.status == "fail"],
+                "newly_failing": len(verdict.broken),
+            }
+        )
+    out["offline"] = {"baseline": baseline.metrics, "faults": table}
 
     strict = quality_only(load_config(ROOT / "gates.llm.yaml"))
-    samples = [load(f"noise-seed{s}") for s in SEEDS]
-    pairs = list(itertools.permutations(samples, 2))
-    out["noise"] = {
-        "runs": len(samples),
-        "ordered_pairs": len(pairs),
-        "task_success": [r.metrics["task_success"] for r in samples],
-        "false_alarms_threshold_only": sum(
-            compare(a, b, relax(strict)).status == "fail" for a, b in pairs
-        ),
-        "false_alarms_with_significance": sum(
-            compare(a, b, strict).status == "fail" for a, b in pairs
-        ),
-        "cases_that_flip": sum(
+    samples = [runner.rescore(load(f"llm-none-seed{s}"), cases) for s in SEEDS]
+
+    def alarms(pairs: list[tuple[Run, Run]]) -> dict[str, int]:
+        return {
+            "comparisons": len(pairs),
+            "fail_with_exact_test": sum(compare(a, b, strict).status == "fail" for a, b in pairs),
+            "fail_threshold_only": sum(
+                compare(a, b, relax(strict)).status == "fail" for a, b in pairs
+            ),
+        }
+
+    faults = {}
+    for fault in FAULTS[1:]:
+        candidate = runner.rescore(load(f"llm-{fault}-seed1"), cases)
+        verdicts = [compare(b, candidate, strict) for b in samples]
+        faults[fault] = {
+            **alarms([(b, candidate) for b in samples]),
+            "metrics": candidate.metrics,
+            "failed_metrics": sorted(
+                {f.metric for v in verdicts for f in v.findings if f.status == "fail"}
+            ),
+        }
+    out["llm"] = {
+        "model": samples[0].environment["model"],
+        "temperature": 0.7,
+        "note": "Comparisons share runs, so counts are descriptive, not independent trials.",
+        "baseline_runs": [r.metrics for r in samples],
+        "cases_that_flip_between_identical_runs": sum(
             len({r.results[i].scores["task_success"] for r in samples}) > 1
-            for i in range(len(samples[0].results))
+            for i in range(len(cases))
         ),
+        "unchanged_application": alarms(list(itertools.permutations(samples, 2))),
+        "faults": faults,
     }
     judged = json.loads((RESULTS / "judge_calibration.json").read_text())
     usable = [r for r in judged["rows"] if r["judge_score"] is not None]
     judge_pairs = [(r["label"], r["judge_score"] >= 0.5) for r in usable]
-    lexical_pairs = [(r["label"], r["lexical"]) for r in judged["rows"]]
+    lexical_pairs = [(r["label"], r["lexical"]) for r in usable]
     either = [(r["label"], r["lexical"] and r["judge_score"] >= 0.5) for r in usable]
 
     def describe(p: list[tuple[bool, bool]]) -> dict[str, float | int]:
@@ -174,7 +182,7 @@ def summarize() -> None:
 
     out["judge"] = {
         "model": judged["model"],
-        "unparseable": len(judged["rows"]) - len(usable),
+        "judge_call_failed": len(judged["rows"]) - len(usable),
         "judge": describe(judge_pairs),
         "lexical": describe(lexical_pairs),
         "flag_if_either_flags": describe(either),
@@ -188,20 +196,18 @@ def main() -> None:
     parser = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
     )
-    parser.add_argument(
-        "steps", nargs="+", choices=["offline", "llm", "noise", "judge", "summarize"]
-    )
+    parser.add_argument("steps", nargs="+", choices=["offline", "llm", "judge", "summarize"])
     steps = parser.parse_args().steps
-    if {"llm", "noise", "judge"} & set(steps) and "EVALGATE_MODEL" not in os.environ:
+    if {"llm", "judge"} & set(steps) and "EVALGATE_MODEL" not in os.environ:
         sys.exit("set EVALGATE_MODEL (and EVALGATE_BASE_URL) to a real model first")
     RUNS.mkdir(parents=True, exist_ok=True)
     for step in steps:
-        if step in ("offline", "llm"):
+        if step == "offline":
             for fault in FAULTS:
-                record(f"{step}-{fault}", step, fault=fault)
-        elif step == "noise":
-            for seed in SEEDS:
-                record(f"noise-seed{seed}", "llm", temperature=0.7, seed=seed)
+                record(f"offline-{fault}", "offline", fault=fault)
+        elif step == "llm":
+            for fault, seed in [("none", s) for s in SEEDS] + [(f, 1) for f in FAULTS[1:]]:
+                record(f"llm-{fault}-seed{seed}", "llm", fault=fault, temperature=0.7, seed=seed)
         elif step == "judge":
             run_judge()
         else:

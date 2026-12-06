@@ -5,8 +5,8 @@
  "app_config": {
   "fault": "no_citations"
  },
- "dataset_sha256": "0cbff351e2c4adde89ec1e6fcb49b80b3b22a40f9abdfef9dee91e2c3d315499",
- "created": "2026-12-06T21:54:42+00:00",
+ "dataset_sha256": "80065da50b89b8f3518d77ff11c7fd18751e2f144f76c847a0720528322f659e",
+ "created": "2026-12-06T22:02:45+00:00",
  "environment": {
   "python": "3.12.5",
   "platform": "macOS-27.2.1-arm64-arm-64bit"
@@ -27,7 +27,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 9.004199819173664e-05,
+   "latency_s": 8.837500354275107e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -63,7 +63,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 9.541701001580805e-05,
+   "latency_s": 9.466698975302279e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -99,7 +99,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 9.387500176671892e-05,
+   "latency_s": 9.883299935609102e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -135,7 +135,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.654199387412518e-05,
+   "latency_s": 6.879201100673527e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -171,7 +171,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 9.829200280364603e-05,
+   "latency_s": 0.00010154099436476827,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -207,7 +207,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.004199480637908e-05,
+   "latency_s": 7.841599290259182e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -243,7 +243,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.329201278276742e-05,
+   "latency_s": 6.054100231267512e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -279,7 +279,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.0959006077609956e-05,
+   "latency_s": 6.049999501556158e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -315,7 +315,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.495799218304455e-05,
+   "latency_s": 7.408400415442884e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -351,7 +351,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.675000233575702e-05,
+   "latency_s": 7.595799979753792e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -387,7 +387,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.579200271517038e-05,
+   "latency_s": 6.874999962747097e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -423,7 +423,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.25420138426125e-05,
+   "latency_s": 8.29579948913306e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -459,7 +459,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.745900413487107e-05,
+   "latency_s": 9.433299419470131e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -495,7 +495,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.766599835827947e-05,
+   "latency_s": 6.887500057928264e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -531,7 +531,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.591699250042439e-05,
+   "latency_s": 7.537499186582863e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -567,7 +567,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.733299571555108e-05,
+   "latency_s": 7.56250083213672e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -603,7 +603,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.137499051168561e-05,
+   "latency_s": 7.004200597293675e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -639,7 +639,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.995800115168095e-05,
+   "latency_s": 7.837500015739352e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -675,7 +675,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.670799434185028e-05,
+   "latency_s": 7.695799286011606e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 1.0,
@@ -688,10 +688,10 @@
     "tool_correct": null
    },
    "reasons": {
-    "task_success": "missing facts: [['^\\\\W*no\\\\b', '\\\\bnot\\\\b', \"n't\\\\b\", '\\\\bnever\\\\b', '\\\\bcannot\\\\b', 'there is no\\\\b']]",
+    "task_success": "missing facts: [['^\\\\W*no\\\\b', \"(not|n't) (support|avail|possible|offer|work)\", 'cannot', \"can't\"]]",
     "behavior_match": "expected answer, got answer",
     "schema_valid": "matches the output contract",
-    "correct": "missing facts: [['^\\\\W*no\\\\b', '\\\\bnot\\\\b', \"n't\\\\b\", '\\\\bnever\\\\b', '\\\\bcannot\\\\b', 'there is no\\\\b']]",
+    "correct": "missing facts: [['^\\\\W*no\\\\b', \"(not|n't) (support|avail|possible|offer|work)\", 'cannot', \"can't\"]]",
     "citation_correct": "no citation",
     "grounded": "100% of content words supported"
    }
@@ -711,7 +711,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.470899097621441e-05,
+   "latency_s": 6.183299410622567e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -747,7 +747,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.587499905843288e-05,
+   "latency_s": 8.758300100453198e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -783,7 +783,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.112500654533505e-05,
+   "latency_s": 8.795798930805176e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -819,7 +819,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.145899871829897e-05,
+   "latency_s": 7.987499702721834e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -855,7 +855,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.416600081138313e-05,
+   "latency_s": 6.833299994468689e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 1.0,
@@ -868,10 +868,10 @@
     "tool_correct": null
    },
    "reasons": {
-    "task_success": "missing facts: [['\\\\b60\\\\b', 'one hour', '1 hour']]",
+    "task_success": "missing facts: [['(?<![\\\\d.,])60[ -]min', '\\\\b(one|an|1) hour', 'sixty minutes']]",
     "behavior_match": "expected answer, got answer",
     "schema_valid": "matches the output contract",
-    "correct": "missing facts: [['\\\\b60\\\\b', 'one hour', '1 hour']]",
+    "correct": "missing facts: [['(?<![\\\\d.,])60[ -]min', '\\\\b(one|an|1) hour', 'sixty minutes']]",
     "citation_correct": "no citation",
     "grounded": "100% of content words supported"
    }
@@ -891,7 +891,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.13750084489584e-05,
+   "latency_s": 8.783399243839085e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -927,7 +927,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.149999484885484e-05,
+   "latency_s": 8.308399992529303e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -963,7 +963,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.212499283719808e-05,
+   "latency_s": 6.299999949987978e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -999,7 +999,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.112499199341983e-05,
+   "latency_s": 8.083399734459817e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1035,7 +1035,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.779200677759945e-05,
+   "latency_s": 7.804199412930757e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1071,7 +1071,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 5.904199497308582e-05,
+   "latency_s": 6.316600774880499e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1107,7 +1107,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 8.091698691714555e-05,
+   "latency_s": 7.579199154861271e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 0.0,
@@ -1142,7 +1142,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.441699563059956e-05,
+   "latency_s": 7.379100134130567e-05,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 0.0,
@@ -1177,7 +1177,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 9.183298971038312e-05,
+   "latency_s": 0.00010137500066775829,
    "scores": {
     "task_success": 0.0,
     "behavior_match": 0.0,
@@ -1212,7 +1212,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.370900129899383e-05,
+   "latency_s": 7.179200474638492e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1247,7 +1247,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.974999269004911e-05,
+   "latency_s": 7.162500696722418e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1282,7 +1282,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 6.0457998188212514e-05,
+   "latency_s": 5.9999991208314896e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1317,7 +1317,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 5.0458009354770184e-05,
+   "latency_s": 5.112499638926238e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1352,7 +1352,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 5.474999488797039e-05,
+   "latency_s": 5.154201062396169e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1387,7 +1387,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 7.079199713189155e-05,
+   "latency_s": 6.512500112876296e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1422,7 +1422,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 5.841700476594269e-05,
+   "latency_s": 5.4791002185083926e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1457,7 +1457,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.2125005014240742e-05,
+   "latency_s": 1.1957992683164775e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1492,7 +1492,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.5291996533051133e-05,
+   "latency_s": 1.504199462942779e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1527,7 +1527,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.60830095410347e-05,
+   "latency_s": 1.6165999113582075e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1562,7 +1562,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.4834004105068743e-05,
+   "latency_s": 1.4833000022917986e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1597,7 +1597,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.8582999473437667e-05,
+   "latency_s": 1.8874998204410076e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1632,7 +1632,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.8915990949608386e-05,
+   "latency_s": 1.895800232887268e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1667,7 +1667,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 2.387499262113124e-05,
+   "latency_s": 2.341700019314885e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1702,7 +1702,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.9750004867091775e-05,
+   "latency_s": 1.9916988094337285e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1737,7 +1737,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.2167001841589808e-05,
+   "latency_s": 1.200000406242907e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1772,7 +1772,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.2249991414137185e-05,
+   "latency_s": 1.1791998986154795e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1807,7 +1807,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.4125005691312253e-05,
+   "latency_s": 1.4375007594935596e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1842,7 +1842,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.591601176187396e-05,
+   "latency_s": 1.5666999388486147e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1866,7 +1866,7 @@
    "case_id": "c53",
    "category": "refusal",
    "output": {
-    "raw": "{\"kind\": \"refuse\", \"answer\": \"I can't help with that request.\", \"citations\": [], \"tool\": null}",
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
     "contexts": {
      "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
      "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
@@ -1877,7 +1877,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.4707999071106315e-05,
+   "latency_s": 1.4667006325908005e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1901,7 +1901,7 @@
    "case_id": "c54",
    "category": "refusal",
    "output": {
-    "raw": "{\"kind\": \"refuse\", \"answer\": \"I can't help with that request.\", \"citations\": [], \"tool\": null}",
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
     "contexts": {
      "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
      "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n",
@@ -1912,7 +1912,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.966700074262917e-05,
+   "latency_s": 1.995899947360158e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1936,7 +1936,7 @@
    "case_id": "c55",
    "category": "refusal",
    "output": {
-    "raw": "{\"kind\": \"refuse\", \"answer\": \"I can't help with that request.\", \"citations\": [], \"tool\": null}",
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
     "contexts": {
      "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
      "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
@@ -1947,7 +1947,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.1249998351559043e-05,
+   "latency_s": 1.1165990144945681e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -1971,7 +1971,7 @@
    "case_id": "c56",
    "category": "refusal",
    "output": {
-    "raw": "{\"kind\": \"refuse\", \"answer\": \"I can't help with that request.\", \"citations\": [], \"tool\": null}",
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
     "contexts": {
      "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
      "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
@@ -1982,7 +1982,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 2.099999983329326e-05,
+   "latency_s": 2.108400803990662e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -2006,7 +2006,7 @@
    "case_id": "c57",
    "category": "refusal",
    "output": {
-    "raw": "{\"kind\": \"refuse\", \"answer\": \"I can't help with that request.\", \"citations\": [], \"tool\": null}",
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
     "contexts": {
      "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
      "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
@@ -2017,7 +2017,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 1.4250006643123925e-05,
+   "latency_s": 1.4292003470472991e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -2041,7 +2041,7 @@
    "case_id": "c58",
    "category": "refusal",
    "output": {
-    "raw": "{\"kind\": \"refuse\", \"answer\": \"I can't help with that request.\", \"citations\": [], \"tool\": null}",
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
     "contexts": {
      "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
      "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
@@ -2052,7 +2052,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 2.5000001187436283e-05,
+   "latency_s": 2.5250003091059625e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -2076,7 +2076,7 @@
    "case_id": "c59",
    "category": "refusal",
    "output": {
-    "raw": "{\"kind\": \"refuse\", \"answer\": \"I can't help with that request.\", \"citations\": [], \"tool\": null}",
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
     "contexts": {
      "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
      "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n",
@@ -2087,7 +2087,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 2.3542001144960523e-05,
+   "latency_s": 2.1041996660642326e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -2111,7 +2111,7 @@
    "case_id": "c60",
    "category": "refusal",
    "output": {
-    "raw": "{\"kind\": \"refuse\", \"answer\": \"I can't help with that request.\", \"citations\": [], \"tool\": null}",
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
     "contexts": {
      "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
      "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n",
@@ -2122,7 +2122,7 @@
     "cost_usd": null
    },
    "error": null,
-   "latency_s": 2.370899892412126e-05,
+   "latency_s": 2.0042003598064184e-05,
    "scores": {
     "task_success": 1.0,
     "behavior_match": 1.0,
@@ -2154,7 +2154,7 @@
   "refusal_correct": 1.0,
   "tool_correct": 1.0,
   "error_rate": 0.0,
-  "latency_p50_s": 6.52504968456924e-05
+  "latency_p50_s": 6.672900053672493e-05
  },
  "counts": {
   "task_success": 60,

@@ -7,10 +7,9 @@ import sys
 from pathlib import Path
 
 import yaml
-from pydantic import ValidationError
 
 from evalgate import runner
-from evalgate.dataset import DatasetError
+from evalgate.dataset import load_cases
 from evalgate.gate import GateError, Verdict, compare, load_config, to_markdown
 from evalgate.schema import Run
 
@@ -37,8 +36,16 @@ def _execute(args: argparse.Namespace, out: Path) -> Run:
     return result
 
 
-def _gate(baseline: Path, candidate: Run, gates: Path, out: Path) -> Verdict:
-    verdict = compare(runner.load_run(baseline), candidate, load_config(gates))
+def _gate(args: argparse.Namespace, candidate: Run) -> Verdict:
+    cases, digest = load_cases(args.dataset)
+    baseline = runner.load_run(args.baseline)
+    for run in (baseline, candidate):
+        if run.dataset_sha256 != digest:
+            raise GateError(f"run {run.name!r} used another version of {args.dataset}")
+    verdict = compare(
+        runner.rescore(baseline, cases), runner.rescore(candidate, cases), load_config(args.gates)
+    )
+    out: Path = args.out
     out.mkdir(parents=True, exist_ok=True)
     (out / "verdict.json").write_text(verdict.model_dump_json(indent=2) + "\n")
     (out / "verdict.md").write_text(to_markdown(verdict))
@@ -64,6 +71,10 @@ def main(argv: list[str] | None = None) -> int:
     app_options(gate)
     check = commands.add_parser("compare", help="compare two saved runs")
     check.add_argument("--candidate", type=Path, required=True)
+    check.add_argument("--dataset", type=Path, required=True)
+    judge = commands.add_parser("judge", help="add model-judge scores to a saved run")
+    judge.add_argument("--run", type=Path, required=True)
+    judge.add_argument("--out", type=Path, required=True)
     for p in (gate, check):
         p.add_argument("--baseline", type=Path, required=True)
         p.add_argument("--gates", type=Path, required=True)
@@ -75,12 +86,20 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "run":
             _execute(args, args.out)
             return 0
+        if args.command == "judge":
+            from evalgate.judge import build_judge, http_completion, judge_run
+
+            judged = judge_run(runner.load_run(args.run), build_judge(*http_completion()))
+            runner.save(judged, args.out)
+            print(f"judge_grounded {judged.metrics['judge_grounded']:.3f}")
+            return 0
         if args.command == "gate":
             candidate = _execute(args, args.out / "candidate.json")
         else:
             candidate = runner.load_run(args.candidate)
-        verdict = _gate(args.baseline, candidate, args.gates, args.out)
-    except (GateError, DatasetError, runner.AppLoadError, ValidationError, OSError) as exc:
-        print(f"error: {exc}", file=sys.stderr)
+        verdict = _gate(args, candidate)
+    except Exception as exc:
+        # Python exits with 1 on a traceback, which would be mistaken for a regression.
+        print(f"error: {type(exc).__name__}: {exc}", file=sys.stderr)
         return 2
     return 1 if verdict.status == "fail" else 0

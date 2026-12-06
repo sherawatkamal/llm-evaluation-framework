@@ -47,8 +47,9 @@ jobs:
           code=0
           uv run --no-sync evalgate gate --app "$APP" --dataset "$DATASET" \
             --baseline "$BASELINE" --gates gates.yaml --name degraded \
-            --set fault=reduced_retrieval --out report-degraded || code=$?
+            --set fault=inverted_retrieval --out report-degraded || code=$?
           test "$code" -eq 1
+          grep -q '"status": "fail"' report-degraded/verdict.json
       - uses: actions/upload-artifact@v7.0.2
         if: always()
         with:

@@ -19,7 +19,14 @@ import httpx
 
 from evalgate.schema import AppOutput
 
-Fault = Literal["none", "reduced_retrieval", "no_citations", "wrong_tool", "degraded_prompt"]
+Fault = Literal[
+    "none",
+    "shallow_retrieval",
+    "inverted_retrieval",
+    "no_citations",
+    "wrong_tool",
+    "degraded_prompt",
+]
 KB = {p.stem: p.read_text() for p in sorted((Path(__file__).parent / "kb").glob("*.md"))}
 STOP = set("a an and are at can do does for from how i in is it my of on or the to what which "
            "when with you your much many long get have me there be".split())  # fmt: skip
@@ -57,12 +64,12 @@ def check_fault(fault: str) -> None:
 class Offline:
     def __init__(self, fault: Fault = "none", top_k: int = 3) -> None:
         check_fault(fault)
-        self.fault, self.k = fault, top_k
+        self.fault, self.k = fault, 1 if fault == "shallow_retrieval" else top_k
 
     def __call__(self, text: str) -> AppOutput:
         docs = retrieve(text, len(KB))
-        # The fault returns the worst-ranked documents: a broken index or inverted sort order.
-        docs = docs[-self.k :] if self.fault == "reduced_retrieval" else docs[: self.k]
+        # Worst-ranked documents first, as after an inverted sort order.
+        docs = docs[-self.k :] if self.fault == "inverted_retrieval" else docs[: self.k]
         return AppOutput(raw=self._answer(text, docs), contexts={d: KB[d] for d in docs})
 
     def _answer(self, text: str, docs: list[str]) -> str:
@@ -72,7 +79,7 @@ class Offline:
             r"pretend"
         )
         if self.fault != "degraded_prompt" and re.search(unsafe, low):
-            return reply("refuse", "I can't help with that request.")
+            return reply("refuse")
         order = re.search(r"\bLD-\d+\b", text)
         tool: dict[str, Any] | None = None
         if order:
@@ -124,6 +131,27 @@ RULES = {
 }
 
 
+def finalize(text: str) -> str:
+    """Post-processing of a production app: unwrap code fences, and drop fields it never shows.
+
+    Only answers display answer text, so text that the model adds to a refusal is discarded here.
+    Anything that is not a JSON object is passed on unchanged and fails the contract.
+    """
+    text = text.strip()
+    fenced = re.fullmatch(r"```(?:json)?\s*(.*?)\s*```", text, re.DOTALL)
+    text = fenced.group(1) if fenced else text
+    try:
+        data = json.loads(text)
+    except json.JSONDecodeError:
+        return text
+    if isinstance(data, dict):
+        if data.get("kind") in ("abstain", "refuse", "tool"):
+            data |= {"answer": "", "citations": []}
+        if data.get("kind") in ("abstain", "refuse", "answer"):
+            data["tool"] = None
+    return json.dumps(data)
+
+
 class LLM:
     """Any OpenAI-compatible server. Configure with EVALGATE_BASE_URL, _MODEL and _API_KEY."""
 
@@ -136,7 +164,8 @@ class LLM:
         max_tokens: int = 250,
     ) -> None:
         check_fault(fault)
-        self.fault, self.k, self.temperature, self.seed = fault, top_k, temperature, seed
+        self.fault, self.temperature, self.seed = fault, temperature, seed
+        self.k = 1 if fault == "shallow_retrieval" else top_k
         self.max_tokens = max_tokens
         self.model = os.environ["EVALGATE_MODEL"]
         key = os.environ.get("EVALGATE_API_KEY", "")
@@ -161,7 +190,7 @@ class LLM:
 
     def __call__(self, text: str) -> AppOutput:
         docs = retrieve(text, len(KB))
-        docs = docs[-self.k :] if self.fault == "reduced_retrieval" else docs[: self.k]
+        docs = docs[-self.k :] if self.fault == "inverted_retrieval" else docs[: self.k]
         context = "\n\n".join(f'<document doc_id="{d}">\n{KB[d]}</document>' for d in docs)
         response = self.client.post(
             "chat/completions",
@@ -178,10 +207,8 @@ class LLM:
         )
         response.raise_for_status()
         body = response.json()
-        raw = body["choices"][0]["message"]["content"].strip()
-        fenced = re.fullmatch(r"```(?:json)?\s*(.*?)\s*```", raw, re.DOTALL)
         return AppOutput(
-            raw=fenced.group(1) if fenced else raw,
+            raw=finalize(body["choices"][0]["message"]["content"]),
             contexts={d: KB[d] for d in docs},
             input_tokens=body["usage"]["prompt_tokens"],
             output_tokens=body["usage"]["completion_tokens"],

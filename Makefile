@@ -21,7 +21,7 @@ gate:
 
 demo-regression: # exits with an error on purpose
 	$(UV) run evalgate gate $(EVAL) --baseline evaluation/baselines/offline.json --gates gates.yaml \
-		--set fault=reduced_retrieval
+		--set fault=inverted_retrieval
 
 calibrate:
 	PYTHONPATH=. $(UV) run python evaluation/scripts/calibrate_evaluators.py
@@ -30,7 +30,7 @@ experiments-offline:
 	$(EXPERIMENT) offline
 
 experiments-llm: # about 700 model calls; needs EVALGATE_MODEL and EVALGATE_BASE_URL
-	$(EXPERIMENT) llm noise judge
+	$(EXPERIMENT) llm judge
 
 summarize:
 	$(EXPERIMENT) summarize

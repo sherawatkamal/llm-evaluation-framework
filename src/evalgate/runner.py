@@ -14,7 +14,7 @@ from typing import Any, Protocol
 
 import httpx
 
-from evalgate.dataset import load_cases
+from evalgate.dataset import DatasetError, load_cases
 from evalgate.evaluators import EVALUATORS, evaluate
 from evalgate.schema import AppOutput, Case, CaseResult, Run
 
@@ -103,6 +103,24 @@ def run_cases(app: Application, cases: list[Case]) -> list[CaseResult]:
             )
         )
     return results
+
+
+def rescore(run_: Run, cases: list[Case]) -> Run:
+    """Apply the current evaluators to stored outputs. Scores added by a judge are kept.
+
+    Stored scores go stale when an evaluator changes, and would then be compared with scores
+    from different code.
+    """
+    by_id = {c.id: c for c in cases}
+    updated = run_.model_copy(deep=True)
+    for result in updated.results:
+        if result.case_id not in by_id:
+            raise DatasetError(f"run {run_.name!r} has an unknown case {result.case_id!r}")
+        scores, reasons = evaluate(by_id[result.case_id], result.output)
+        result.scores |= scores
+        result.reasons |= reasons
+    updated.metrics, updated.counts = aggregate(updated.results)
+    return updated
 
 
 def run(name: str, app_ref: str, config: dict[str, Any], dataset: Path) -> Run:

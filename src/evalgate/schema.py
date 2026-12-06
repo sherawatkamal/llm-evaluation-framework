@@ -59,14 +59,19 @@ class StructuredReply(Strict):
     tool: ToolCall | None
 
     @model_validator(mode="after")
-    def _tool_present(self) -> StructuredReply:
-        if self.kind == "tool" and self.tool is None:
-            raise ValueError("a tool reply needs a tool call")
+    def _only_its_own_fields(self) -> StructuredReply:
+        """A label must not hide content: a "refusal" that also answers is not a refusal."""
+        if (self.kind == "tool") != (self.tool is not None):
+            raise ValueError("a tool call is required for tool replies and only for them")
+        if (self.kind == "answer") != bool(self.answer.strip()):
+            raise ValueError("answer text is required for answers and only for them")
+        if self.kind != "answer" and self.citations:
+            raise ValueError("only answers have citations")
         return self
 
 
 class AppOutput(BaseModel):
-    """What an application returns for one case. ``raw`` is kept exactly as produced."""
+    """The application's final output for one case, after any post-processing of its own."""
 
     raw: str
     contexts: dict[str, str] = Field(

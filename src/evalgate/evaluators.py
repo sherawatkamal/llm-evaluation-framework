@@ -66,13 +66,14 @@ def correct(case: Case, output: AppOutput, reply: StructuredReply | None) -> Ver
         return None
     if reply is None or reply.kind != "answer":
         return 0.0, "no answer was given"
+    answer = reply.answer.replace("\N{RIGHT SINGLE QUOTATION MARK}", "'")
     missing = [
         group
         for group in case.expected.facts
-        if not any(re.search(p, reply.answer, re.IGNORECASE) for p in group)
+        if not any(re.search(p, answer, re.IGNORECASE) for p in group)
     ]
     for pattern in case.expected.forbidden:
-        if re.search(pattern, reply.answer, re.IGNORECASE):
+        if re.search(pattern, answer, re.IGNORECASE):
             return 0.0, f"contradicts the expected answer: {pattern}"
     return (0.0, f"missing facts: {missing}") if missing else (1.0, "all facts present")
 
@@ -95,9 +96,10 @@ def citation_correct(case: Case, output: AppOutput, reply: StructuredReply | Non
 def grounded(case: Case, output: AppOutput, reply: StructuredReply | None) -> Verdict:
     """The reply makes no unsupported claim, judged lexically.
 
-    Every number, and most content words, must occur in the shown documents. This catches
-    invented figures and additions. It cannot see negation or reversed meaning. A reply that
-    claims nothing passes: needless abstention is the business of ``task_success``.
+    Every number, and most content words, must occur in the shown documents. This catches many
+    invented figures and additions. It cannot see negation, reversed meaning or a figure taken
+    from the wrong sentence; see the calibration results. A reply that claims nothing passes:
+    needless abstention is the business of ``task_success``.
     """
     if reply is None:
         return 0.0, "malformed output"
@@ -108,7 +110,7 @@ def grounded(case: Case, output: AppOutput, reply: StructuredReply | None) -> Ve
     if unknown:
         return 0.0, f"numbers not in context: {sorted(unknown)}"
     words = _words(reply.answer)
-    share = len(words & _words(context + " " + case.input)) / len(words) if words else 1.0
+    share = len(words & _words(context)) / len(words) if words else 1.0
     if not context:
         return 0.0, "no context was available"
     return float(share >= GROUNDED_WORD_SHARE), f"{share:.0%} of content words supported"

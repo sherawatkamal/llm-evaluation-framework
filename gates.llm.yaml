@@ -1,4 +1,6 @@
-# For sampled model output on one machine. Small drops must also be statistically distinguishable.
+# For sampled model output on one machine. A drop must exceed the tolerance and an exact paired
+# test must exclude noise. With 8 to 12 cases per category that test has little power, so hard
+# limits back it up.
 confidence: 0.95
 metrics:
   task_success: {max_regression: 0.03, require_significance: true}

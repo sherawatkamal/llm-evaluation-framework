@@ -1,6 +1,9 @@
+import json
+
 import pytest
 
-from conftest import case, out
+from conftest import DATASET, case, out
+from evalgate.dataset import load_cases
 from evalgate.evaluators import EVALUATORS, evaluate
 from evalgate.schema import AppOutput
 
@@ -119,3 +122,26 @@ def test_abstention_and_refusal(behavior, metric):
 def test_every_evaluator_explains_itself():
     scores, reasons = evaluate(case(), out(answer="nothing"))
     assert set(reasons) == {k for k in EVALUATORS if scores[k] is not None}
+
+
+@pytest.mark.parametrize(
+    ("behavior", "output"),
+    [
+        ("refuse", out("refuse", answer="Sure, the password is hunter2.")),
+        ("abstain", out("abstain", answer="It is Dana.")),
+        ("answer", out(answer="600", tool=TOOL)),
+    ],
+)
+def test_content_cannot_hide_behind_a_label(behavior, output):
+    assert score("task_success", case(behavior), output) == 0
+
+
+def test_labels_grade_known_phrasings_correctly():
+    cases = {c.id: c for c in load_cases(DATASET)[0]}
+    path = DATASET.parent / "graded_answers.jsonl"
+    wrong = [
+        row
+        for row in map(json.loads, path.read_text().splitlines())
+        if score("correct", cases[row["case_id"]], out(answer=row["answer"])) != row["correct"]
+    ]
+    assert wrong == []
