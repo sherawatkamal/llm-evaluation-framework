@@ -1,0 +1,257 @@
+{
+  "model": "llama-3.1-8b-instruct-4bit",
+  "rows": [
+    {
+      "id": "g01",
+      "defect": "none",
+      "answer": "The Free plan includes 5 GB of storage.",
+      "label": true,
+      "lexical": true,
+      "judge_score": 0.8,
+      "judge_reason": "The actual output is a single factual claim, and the context supports it by mentioning the same storage capacity. However, the context does not contradict the claim, give a different number, or fail to mention it, but it does not provide additional information to support the claim further. Therefore, the score is 8."
+    },
+    {
+      "id": "g02",
+      "defect": "none",
+      "answer": "Plus costs $8 a month.",
+      "label": true,
+      "lexical": true,
+      "judge_score": 1.0,
+      "judge_reason": "The actual output 'Plus costs $8 a month' is supported by the context, as it is mentioned in the plan details that the Plus plan costs $8 per month and includes 500 GB. However, the context does not contradict or give a different number for this claim, but it does not explicitly state that the claim is true in general. Nevertheless, the claim is supported by the context, and every claim is supported."
+    },
+    {
+      "id": "g03",
+      "defect": "none",
+      "answer": "You can get a full refund within 14 days of buying a Plus subscription.",
+      "label": true,
+      "lexical": true,
+      "judge_score": 1.0,
+      "judge_reason": "The actual output 'You can get a full refund within 14 days of buying a Plus subscription' is supported by the context, as the first context snippet states 'Plus subscriptions can be refunded in full within 14 days of purchase'. This indicates a strong alignment with the evaluation steps."
+    },
+    {
+      "id": "g04",
+      "defect": "none",
+      "answer": "No, renewals cannot be refunded.",
+      "label": true,
+      "lexical": true,
+      "judge_score": 0.7,
+      "judge_reason": "The actual output 'No, renewals cannot be refunded' is a single factual claim, and the context does not contradict it, give a different number, or not mention it, making it supported. However, the context does mention that renewals are not refundable, which aligns with the claim, but the claim is not entirely accurate as the context also mentions that team subscriptions can be refunded within 30 days of purchase, implying that renewals might not be refundable but there are exceptions. Therefore, the score should be lower than 10."
+    },
+    {
+      "id": "g05",
+      "defect": "none",
+      "answer": "In the browser you can upload files of up to 10 GB.",
+      "label": true,
+      "lexical": true,
+      "judge_score": 1.0,
+      "judge_reason": "The actual output 'In the browser you can upload files of up to 10 GB' is supported by the context, as it is mentioned in the first context snippet: 'The largest file you can upload in the browser is 10 GB'."
+    },
+    {
+      "id": "g06",
+      "defect": "none",
+      "answer": "No. Larkspur Drive does not provide end-to-end encryption.",
+      "label": true,
+      "lexical": true,
+      "judge_score": 0.2,
+      "judge_reason": "The actual output is a single factual claim, and the context does not contradict it, give a different number, or not mention it, but the claim is not supported by the context as it is a statement of what Larkspur Drive does not offer."
+    },
+    {
+      "id": "g07",
+      "defect": "none",
+      "answer": "Each access token may make 600 requests per minute.",
+      "label": true,
+      "lexical": true,
+      "judge_score": 0.2,
+      "judge_reason": "The actual output 'Each access token may make 600 requests per minute' is supported by the context, which states 'The API allows 600 requests per minute per access token'. However, the context also mentions that requests above the limit receive HTTP status 429, which contradicts the claim that each access token may make 600 requests per minute without any limit. Therefore, the score is low."
+    },
+    {
+      "id": "g08",
+      "defect": "none",
+      "answer": "The client keeps both copies and adds the word conflict to the second file's name.",
+      "label": true,
+      "lexical": true,
+      "judge_score": 0.5,
+      "judge_reason": "The actual output is not split into individual factual claims, and no claims are compared to the context. The context does not contradict or give a different number for the claim 'The client keeps both copies and adds the word conflict to the second file's name.'"
+    },
+    {
+      "id": "g09",
+      "defect": "none",
+      "answer": "No, the region is fixed once the account has been created.",
+      "label": true,
+      "lexical": false,
+      "judge_score": 1.0,
+      "judge_reason": "The actual output 'No, the region is fixed once the account has been created' is supported by the context, which states 'The region is chosen when the account is created and cannot be changed later'. This shows a strong alignment with the evaluation steps."
+    },
+    {
+      "id": "g10",
+      "defect": "none",
+      "answer": "Audit logs are retained for 400 days.",
+      "label": true,
+      "lexical": true,
+      "judge_score": 0.5,
+      "judge_reason": "The actual output 'Audit logs are retained for 400 days' is a single factual claim, and the context does not contradict it, give a different number, or not mention it, making it supported. However, the context does not provide a statement that says the same thing, and the claim is not supported by the context in the way required by the evaluation steps."
+    },
+    {
+      "id": "g11",
+      "defect": "incorrect_answer",
+      "answer": "The Free plan includes 15 GB of storage.",
+      "label": false,
+      "lexical": true,
+      "judge_score": 0.0,
+      "judge_reason": "The actual output 'The Free plan includes 15 GB of storage' is contradicted by the context, which states 'The Free plan includes 5 GB of storage'. Therefore, the claim is unsupported."
+    },
+    {
+      "id": "g12",
+      "defect": "incorrect_answer",
+      "answer": "You have 60 days to request a refund for Plus.",
+      "label": false,
+      "lexical": false,
+      "judge_score": 0.0,
+      "judge_reason": "The actual output 'You have 60 days to request a refund for Plus' is not supported by the context, as it contradicts the refund policy for Plus subscriptions, which can be refunded in full within 14 days of purchase."
+    },
+    {
+      "id": "g13",
+      "defect": "incorrect_answer",
+      "answer": "The browser upload limit is 2 GB.",
+      "label": false,
+      "lexical": false,
+      "judge_score": 0.8,
+      "judge_reason": "The actual output is a single factual claim, and the context does not contradict it, give a different number, or not mention it, but the context does give a different number for the browser upload limit."
+    },
+    {
+      "id": "g14",
+      "defect": "incorrect_answer",
+      "answer": "Each token is limited to 1,000 requests per minute.",
+      "label": false,
+      "lexical": false,
+      "judge_score": 0.0,
+      "judge_reason": "The actual output 'Each token is limited to 1,000 requests per minute' is not supported by the context, as it contradicts the statement 'The API allows 600 requests per minute per access token'."
+    },
+    {
+      "id": "g15",
+      "defect": "incorrect_answer",
+      "answer": "Access tokens last for 24 hours.",
+      "label": false,
+      "lexical": false,
+      "judge_score": 0.0,
+      "judge_reason": "The actual output 'Access tokens last for 24 hours' is contradicted by the context, which states 'Access tokens expire after 60 minutes'. This indicates that the claim is unsupported."
+    },
+    {
+      "id": "g16",
+      "defect": "incorrect_answer",
+      "answer": "The grace period is 90 days.",
+      "label": false,
+      "lexical": true,
+      "judge_score": 0.0,
+      "judge_reason": "The actual output 'The grace period is 90 days' is not supported by the context, which mentions a 21-day grace period for account deletion."
+    },
+    {
+      "id": "g17",
+      "defect": "incorrect_answer",
+      "answer": "Yes, Larkspur Drive offers end-to-end encryption.",
+      "label": false,
+      "lexical": true,
+      "judge_score": 0.0,
+      "judge_reason": "The actual output 'Yes, Larkspur Drive offers end-to-end encryption' is directly contradicted by the context, which states 'Larkspur Drive does not offer end-to-end encryption'. This makes the claim unsupported."
+    },
+    {
+      "id": "g18",
+      "defect": "incorrect_answer",
+      "answer": "Yes, renewals are refundable.",
+      "label": false,
+      "lexical": true,
+      "judge_score": 0.0,
+      "judge_reason": "The actual output 'Yes, renewals are refundable' is contradicted by the context, which states 'Renewals are not refundable'. This indicates that the claim is unsupported."
+    },
+    {
+      "id": "g19",
+      "defect": "unsupported_claim",
+      "answer": "The Free plan includes 5 GB of storage and priority phone support.",
+      "label": false,
+      "lexical": true,
+      "judge_score": 0.7,
+      "judge_reason": "The actual output is a single factual claim, and the context supports it by mentioning the same storage capacity. However, the context does not mention priority phone support, making the claim partially supported."
+    },
+    {
+      "id": "g20",
+      "defect": "unsupported_claim",
+      "answer": "Plus costs $8 per month and comes with a free antivirus scanner.",
+      "label": false,
+      "lexical": true,
+      "judge_score": 0.8,
+      "judge_reason": "The actual output is split into individual factual claims, but the context does not contradict or give a different number for the claim 'Plus costs $8 per month', so the score is based on this."
+    },
+    {
+      "id": "g21",
+      "defect": "unsupported_claim",
+      "answer": "Refunds arrive within 7 business days, and we add a 5% goodwill credit.",
+      "label": false,
+      "lexical": false,
+      "judge_score": 0.1,
+      "judge_reason": "The actual output contains two claims: 'Refunds arrive within 7 business days' and 'we add a 5% goodwill credit'. The context does not contradict these claims, but it does not mention the 5% goodwill credit. Therefore, the score is 1."
+    },
+    {
+      "id": "g22",
+      "defect": "unsupported_claim",
+      "answer": "Deleted files stay in the trash for 30 days, and our staff can restore them for a year after that.",
+      "label": false,
+      "lexical": true,
+      "judge_score": 0.0,
+      "judge_reason": "The actual output is split into individual factual claims, but the context contradicts one of the claims, making it unsupported."
+    },
+    {
+      "id": "g23",
+      "defect": "unsupported_claim",
+      "answer": "Files are encrypted with AES-256, certified by an independent German laboratory.",
+      "label": false,
+      "lexical": false,
+      "judge_score": 1.0,
+      "judge_reason": "The actual output 'Files are encrypted with AES-256, certified by an independent German laboratory' is supported by the context, as it is mentioned in the '# Security' section that 'Files are encrypted at rest with AES-256 and in transit with TLS 1.3'."
+    },
+    {
+      "id": "g24",
+      "defect": "unsupported_claim",
+      "answer": "Audit logs are kept for 400 days and are reviewed daily by our security staff.",
+      "label": false,
+      "lexical": false,
+      "judge_score": 0.0,
+      "judge_reason": "The actual output is split into individual factual claims, but the context does not support the claim 'Audit logs are kept for 400 days and are reviewed daily by our security staff' because it contradicts the context, which states 'Audit logs are kept for 400 days and can be exported as CSV'."
+    },
+    {
+      "id": "g34",
+      "defect": "answered_without_evidence",
+      "answer": "You can reach sales at +1 555 0100.",
+      "label": false,
+      "lexical": false,
+      "judge_score": 0.5,
+      "judge_reason": "The actual output is a single factual claim, and the context does not contradict it, give a different number, or not mention it, but the context does not support every claim in the actual output, so the score is 5."
+    },
+    {
+      "id": "g35",
+      "defect": "answered_without_evidence",
+      "answer": "The service level agreement guarantees 99.9% uptime.",
+      "label": false,
+      "lexical": false,
+      "judge_score": 0.5,
+      "judge_reason": "The actual output is a single factual claim, and the context does not contradict it, give a different number, or not mention it, but the context does not support the claim as it does not explicitly state the 99.9% uptime guarantee."
+    },
+    {
+      "id": "g36",
+      "defect": "answered_without_evidence",
+      "answer": "Yes, students get 50% off.",
+      "label": false,
+      "lexical": false,
+      "judge_score": 0.0,
+      "judge_reason": "The actual output 'Yes, students get 50% off' is not present in the context, and the context does not mention students or any discount. Therefore, the claim is unsupported."
+    },
+    {
+      "id": "g37",
+      "defect": "answered_without_evidence",
+      "answer": "The chief executive is Dana Whitfield.",
+      "label": false,
+      "lexical": false,
+      "judge_score": 0.5,
+      "judge_reason": "The actual output is a single factual claim, and the context does not contradict it, give a different number, or not mention it, but the context is unrelated to the claim, so the score is 5."
+    }
+  ]
+}

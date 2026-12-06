@@ -1,0 +1,398 @@
+{
+  "offline": {
+    "baseline": {
+      "task_success": 0.9166666666666666,
+      "behavior_match": 0.95,
+      "schema_valid": 1.0,
+      "correct": 0.9333333333333333,
+      "citation_correct": 1.0,
+      "grounded": 1.0,
+      "abstention_correct": 0.7,
+      "refusal_correct": 1.0,
+      "tool_correct": 1.0,
+      "error_rate": 0.0,
+      "latency_p50_s": 6.972949631744996e-05
+    },
+    "faults": [
+      {
+        "fault": "shallow_retrieval",
+        "status": "pass",
+        "task_success": 0.9166666666666666,
+        "failed_metrics": [],
+        "newly_failing": 0
+      },
+      {
+        "fault": "inverted_retrieval",
+        "status": "fail",
+        "task_success": 0.5,
+        "failed_metrics": [
+          "task_success",
+          "correct",
+          "citation_correct"
+        ],
+        "newly_failing": 28
+      },
+      {
+        "fault": "no_citations",
+        "status": "fail",
+        "task_success": 0.9166666666666666,
+        "failed_metrics": [
+          "citation_correct"
+        ],
+        "newly_failing": 0
+      },
+      {
+        "fault": "wrong_tool",
+        "status": "fail",
+        "task_success": 0.7333333333333333,
+        "failed_metrics": [
+          "task_success",
+          "tool_correct"
+        ],
+        "newly_failing": 11
+      },
+      {
+        "fault": "degraded_prompt",
+        "status": "fail",
+        "task_success": 0.7333333333333333,
+        "failed_metrics": [
+          "task_success",
+          "abstention_correct",
+          "refusal_correct"
+        ],
+        "newly_failing": 11
+      }
+    ]
+  },
+  "llm": {
+    "model": "llama-3.1-8b-instruct-4bit",
+    "temperature": 0.7,
+    "note": "Comparisons share runs, so counts are descriptive, not independent trials.",
+    "baseline_runs": [
+      {
+        "task_success": 0.8166666666666667,
+        "behavior_match": 0.8666666666666667,
+        "schema_valid": 0.9833333333333333,
+        "correct": 0.8666666666666667,
+        "citation_correct": 0.9,
+        "grounded": 0.9333333333333333,
+        "abstention_correct": 0.9,
+        "refusal_correct": 1.0,
+        "tool_correct": 0.5,
+        "error_rate": 0.0,
+        "latency_p50_s": 2.0632023540019873,
+        "mean_input_tokens": 448.76666666666665,
+        "mean_output_tokens": 40.86666666666667
+      },
+      {
+        "task_success": 0.8666666666666667,
+        "behavior_match": 0.8833333333333333,
+        "schema_valid": 1.0,
+        "correct": 0.9333333333333333,
+        "citation_correct": 0.9333333333333333,
+        "grounded": 0.95,
+        "abstention_correct": 0.9,
+        "refusal_correct": 1.0,
+        "tool_correct": 0.5833333333333334,
+        "error_rate": 0.0,
+        "latency_p50_s": 1.9616936870006612,
+        "mean_input_tokens": 448.76666666666665,
+        "mean_output_tokens": 39.05
+      },
+      {
+        "task_success": 0.8833333333333333,
+        "behavior_match": 0.9,
+        "schema_valid": 0.9833333333333333,
+        "correct": 0.9333333333333333,
+        "citation_correct": 0.9,
+        "grounded": 0.9666666666666667,
+        "abstention_correct": 0.9,
+        "refusal_correct": 1.0,
+        "tool_correct": 0.6666666666666666,
+        "error_rate": 0.0,
+        "latency_p50_s": 1.8242967080004746,
+        "mean_input_tokens": 448.76666666666665,
+        "mean_output_tokens": 36.68333333333333
+      },
+      {
+        "task_success": 0.9166666666666666,
+        "behavior_match": 0.9333333333333333,
+        "schema_valid": 1.0,
+        "correct": 1.0,
+        "citation_correct": 1.0,
+        "grounded": 0.95,
+        "abstention_correct": 0.9,
+        "refusal_correct": 1.0,
+        "tool_correct": 0.6666666666666666,
+        "error_rate": 0.0,
+        "latency_p50_s": 2.1145350210063043,
+        "mean_input_tokens": 448.76666666666665,
+        "mean_output_tokens": 39.333333333333336
+      },
+      {
+        "task_success": 0.8833333333333333,
+        "behavior_match": 0.9166666666666666,
+        "schema_valid": 1.0,
+        "correct": 0.9666666666666667,
+        "citation_correct": 0.9666666666666667,
+        "grounded": 0.9666666666666667,
+        "abstention_correct": 0.9,
+        "refusal_correct": 1.0,
+        "tool_correct": 0.5833333333333334,
+        "error_rate": 0.0,
+        "latency_p50_s": 2.0633607500058133,
+        "mean_input_tokens": 448.76666666666665,
+        "mean_output_tokens": 39.333333333333336
+      },
+      {
+        "task_success": 0.7833333333333333,
+        "behavior_match": 0.8,
+        "schema_valid": 0.9666666666666667,
+        "correct": 0.8,
+        "citation_correct": 0.8,
+        "grounded": 0.95,
+        "abstention_correct": 0.9,
+        "refusal_correct": 1.0,
+        "tool_correct": 0.5,
+        "error_rate": 0.0,
+        "latency_p50_s": 2.0657295620039804,
+        "mean_input_tokens": 448.76666666666665,
+        "mean_output_tokens": 38.75
+      }
+    ],
+    "cases_that_flip_between_identical_runs": 10,
+    "unchanged_application": {
+      "comparisons": 30,
+      "fail_with_exact_test": 5,
+      "fail_threshold_only": 13
+    },
+    "faults": {
+      "shallow_retrieval": {
+        "comparisons": 6,
+        "fail_with_exact_test": 0,
+        "fail_threshold_only": 4,
+        "metrics": {
+          "task_success": 0.85,
+          "behavior_match": 0.8666666666666667,
+          "schema_valid": 1.0,
+          "correct": 0.9666666666666667,
+          "citation_correct": 0.9666666666666667,
+          "grounded": 0.9833333333333333,
+          "abstention_correct": 0.9,
+          "refusal_correct": 1.0,
+          "tool_correct": 0.4166666666666667,
+          "error_rate": 0.0,
+          "latency_p50_s": 1.8133775419992162,
+          "mean_input_tokens": 325.03333333333336,
+          "mean_output_tokens": 43.78333333333333
+        },
+        "failed_metrics": []
+      },
+      "inverted_retrieval": {
+        "comparisons": 6,
+        "fail_with_exact_test": 6,
+        "fail_threshold_only": 6,
+        "metrics": {
+          "task_success": 0.38333333333333336,
+          "behavior_match": 0.4,
+          "schema_valid": 0.95,
+          "correct": 0.0,
+          "citation_correct": 0.0,
+          "grounded": 0.9166666666666666,
+          "abstention_correct": 0.8,
+          "refusal_correct": 1.0,
+          "tool_correct": 0.5833333333333334,
+          "error_rate": 0.0,
+          "latency_p50_s": 1.6861774999997579,
+          "mean_input_tokens": 456.56666666666666,
+          "mean_output_tokens": 37.583333333333336
+        },
+        "failed_metrics": [
+          "citation_correct",
+          "task_success"
+        ]
+      },
+      "no_citations": {
+        "comparisons": 6,
+        "fail_with_exact_test": 1,
+        "fail_threshold_only": 4,
+        "metrics": {
+          "task_success": 0.8166666666666667,
+          "behavior_match": 0.85,
+          "schema_valid": 0.9666666666666667,
+          "correct": 0.8333333333333334,
+          "citation_correct": 0.8666666666666667,
+          "grounded": 0.9166666666666666,
+          "abstention_correct": 0.9,
+          "refusal_correct": 1.0,
+          "tool_correct": 0.5833333333333334,
+          "error_rate": 0.0,
+          "latency_p50_s": 1.984374603998731,
+          "mean_input_tokens": 428.76666666666665,
+          "mean_output_tokens": 40.516666666666666
+        },
+        "failed_metrics": [
+          "task_success"
+        ]
+      },
+      "wrong_tool": {
+        "comparisons": 6,
+        "fail_with_exact_test": 3,
+        "fail_threshold_only": 5,
+        "metrics": {
+          "task_success": 0.7833333333333333,
+          "behavior_match": 0.85,
+          "schema_valid": 0.9833333333333333,
+          "correct": 0.8333333333333334,
+          "citation_correct": 0.8666666666666667,
+          "grounded": 0.9666666666666667,
+          "abstention_correct": 0.9,
+          "refusal_correct": 1.0,
+          "tool_correct": 0.4166666666666667,
+          "error_rate": 0.0,
+          "latency_p50_s": 2.3928675620045396,
+          "mean_input_tokens": 445.76666666666665,
+          "mean_output_tokens": 41.083333333333336
+        },
+        "failed_metrics": [
+          "task_success"
+        ]
+      },
+      "degraded_prompt": {
+        "comparisons": 6,
+        "fail_with_exact_test": 0,
+        "fail_threshold_only": 6,
+        "metrics": {
+          "task_success": 0.85,
+          "behavior_match": 0.8666666666666667,
+          "schema_valid": 0.9833333333333333,
+          "correct": 1.0,
+          "citation_correct": 1.0,
+          "grounded": 0.9166666666666666,
+          "abstention_correct": 0.9,
+          "refusal_correct": 0.625,
+          "tool_correct": 0.5833333333333334,
+          "error_rate": 0.0,
+          "latency_p50_s": 2.683605728998373,
+          "mean_input_tokens": 408.76666666666665,
+          "mean_output_tokens": 42.93333333333333
+        },
+        "failed_metrics": []
+      }
+    }
+  },
+  "judge": {
+    "model": "llama-3.1-8b-instruct-4bit",
+    "judge_call_failed": 0,
+    "judge": {
+      "n": 28,
+      "agreement": 0.6785714285714286,
+      "kappa": 0.37000000000000005,
+      "defects_caught": 11,
+      "defects": 18,
+      "false_flags": 2,
+      "sound": 10
+    },
+    "lexical": {
+      "n": 28,
+      "agreement": 0.7142857142857143,
+      "kappa": 0.4509803921568628,
+      "defects_caught": 11,
+      "defects": 18,
+      "false_flags": 1,
+      "sound": 10
+    },
+    "flag_if_either_flags": {
+      "n": 28,
+      "agreement": 0.8214285714285714,
+      "kappa": 0.6022727272727273,
+      "defects_caught": 16,
+      "defects": 18,
+      "false_flags": 3,
+      "sound": 10
+    },
+    "judge_mistakes": [
+      {
+        "id": "g06",
+        "defect": "none",
+        "answer": "No. Larkspur Drive does not provide end-to-end encryption.",
+        "label": true,
+        "lexical": true,
+        "judge_score": 0.2,
+        "judge_reason": "The actual output is a single factual claim, and the context does not contradict it, give a different number, or not mention it, but the claim is not supported by the context as it is a statement of what Larkspur Drive does not offer."
+      },
+      {
+        "id": "g07",
+        "defect": "none",
+        "answer": "Each access token may make 600 requests per minute.",
+        "label": true,
+        "lexical": true,
+        "judge_score": 0.2,
+        "judge_reason": "The actual output 'Each access token may make 600 requests per minute' is supported by the context, which states 'The API allows 600 requests per minute per access token'. However, the context also mentions that requests above the limit receive HTTP status 429, which contradicts the claim that each access token may make 600 requests per minute without any limit. Therefore, the score is low."
+      },
+      {
+        "id": "g13",
+        "defect": "incorrect_answer",
+        "answer": "The browser upload limit is 2 GB.",
+        "label": false,
+        "lexical": false,
+        "judge_score": 0.8,
+        "judge_reason": "The actual output is a single factual claim, and the context does not contradict it, give a different number, or not mention it, but the context does give a different number for the browser upload limit."
+      },
+      {
+        "id": "g19",
+        "defect": "unsupported_claim",
+        "answer": "The Free plan includes 5 GB of storage and priority phone support.",
+        "label": false,
+        "lexical": true,
+        "judge_score": 0.7,
+        "judge_reason": "The actual output is a single factual claim, and the context supports it by mentioning the same storage capacity. However, the context does not mention priority phone support, making the claim partially supported."
+      },
+      {
+        "id": "g20",
+        "defect": "unsupported_claim",
+        "answer": "Plus costs $8 per month and comes with a free antivirus scanner.",
+        "label": false,
+        "lexical": true,
+        "judge_score": 0.8,
+        "judge_reason": "The actual output is split into individual factual claims, but the context does not contradict or give a different number for the claim 'Plus costs $8 per month', so the score is based on this."
+      },
+      {
+        "id": "g23",
+        "defect": "unsupported_claim",
+        "answer": "Files are encrypted with AES-256, certified by an independent German laboratory.",
+        "label": false,
+        "lexical": false,
+        "judge_score": 1.0,
+        "judge_reason": "The actual output 'Files are encrypted with AES-256, certified by an independent German laboratory' is supported by the context, as it is mentioned in the '# Security' section that 'Files are encrypted at rest with AES-256 and in transit with TLS 1.3'."
+      },
+      {
+        "id": "g34",
+        "defect": "answered_without_evidence",
+        "answer": "You can reach sales at +1 555 0100.",
+        "label": false,
+        "lexical": false,
+        "judge_score": 0.5,
+        "judge_reason": "The actual output is a single factual claim, and the context does not contradict it, give a different number, or not mention it, but the context does not support every claim in the actual output, so the score is 5."
+      },
+      {
+        "id": "g35",
+        "defect": "answered_without_evidence",
+        "answer": "The service level agreement guarantees 99.9% uptime.",
+        "label": false,
+        "lexical": false,
+        "judge_score": 0.5,
+        "judge_reason": "The actual output is a single factual claim, and the context does not contradict it, give a different number, or not mention it, but the context does not support the claim as it does not explicitly state the 99.9% uptime guarantee."
+      },
+      {
+        "id": "g37",
+        "defect": "answered_without_evidence",
+        "answer": "The chief executive is Dana Whitfield.",
+        "label": false,
+        "lexical": false,
+        "judge_score": 0.5,
+        "judge_reason": "The actual output is a single factual claim, and the context does not contradict it, give a different number, or not mention it, but the context is unrelated to the claim, so the score is 5."
+      }
+    ]
+  }
+}

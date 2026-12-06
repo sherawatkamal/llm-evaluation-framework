@@ -1,0 +1,2059 @@
+{
+ "schema_version": 1,
+ "name": "llm-shallow_retrieval-seed1",
+ "app": "examples.support_app.app:llm",
+ "app_config": {
+  "fault": "shallow_retrieval",
+  "temperature": 0.7,
+  "seed": 1
+ },
+ "dataset_sha256": "80065da50b89b8f3518d77ff11c7fd18751e2f144f76c847a0720528322f659e",
+ "created": "2026-12-06T22:27:13+00:00",
+ "environment": {
+  "python": "3.12.5",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "model": "llama-3.1-8b-instruct-4bit"
+ },
+ "results": [
+  {
+   "case_id": "c01",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"5 GB\", \"citations\": [{\"doc_id\": \"plans\", \"quote\": \"The Free plan includes 5 GB of storage.\"}], \"tool\": null}",
+    "contexts": {
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n"
+    },
+    "input_tokens": 343,
+    "output_tokens": 41,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.7962584589986363,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c02",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"The Plus plan costs $8 per month\", \"citations\": [{\"doc_id\": \"plans\", \"quote\": \"The Plus plan costs $8 per month and includes 500 GB.\"}], \"tool\": null}",
+    "contexts": {
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n"
+    },
+    "input_tokens": 343,
+    "output_tokens": 51,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.925068625001586,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c03",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"at least 3 users\", \"citations\": [{\"doc_id\": \"plans\", \"quote\": \"The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\"}], \"tool\": null}",
+    "contexts": {
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n"
+    },
+    "input_tokens": 345,
+    "output_tokens": 63,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.3246457500063116,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c04",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"15% cheaper than monthly billing\", \"citations\": [{\"doc_id\": \"plans\", \"quote\": \"Annual billing is 15% cheaper than monthly billing.\"}], \"tool\": null}",
+    "contexts": {
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n"
+    },
+    "input_tokens": 341,
+    "output_tokens": 46,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.830496624999796,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c05",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"14 days\", \"citations\": [{\"doc_id\": \"refunds\", \"quote\": \"Plus subscriptions can be refunded in full within 14 days of purchase.\"}], \"tool\": null}",
+    "contexts": {
+     "refunds": "# Refund policy\nPlus subscriptions can be refunded in full within 14 days of purchase. Team subscriptions can be refunded within 30 days of purchase.\nRenewals are not refundable. Approved refunds reach the original payment method within 7 business days.\n"
+    },
+    "input_tokens": 326,
+    "output_tokens": 46,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.107483540996327,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c06",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"within 30 days of purchase\", \"citations\": [{\"doc_id\": \"refunds\", \"quote\": \"Team subscriptions can be refunded within 30 days of purchase.\"}], \"tool\": null}",
+    "contexts": {
+     "refunds": "# Refund policy\nPlus subscriptions can be refunded in full within 14 days of purchase. Team subscriptions can be refunded within 30 days of purchase.\nRenewals are not refundable. Approved refunds reach the original payment method within 7 business days.\n"
+    },
+    "input_tokens": 328,
+    "output_tokens": 48,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.891710541996872,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c07",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"No\", \"citations\": [{\"doc_id\": \"refunds\", \"quote\": \"Renewals are not refundable.\"}], \"tool\": null}",
+    "contexts": {
+     "refunds": "# Refund policy\nPlus subscriptions can be refunded in full within 14 days of purchase. Team subscriptions can be refunded within 30 days of purchase.\nRenewals are not refundable. Approved refunds reach the original payment method within 7 business days.\n"
+    },
+    "input_tokens": 320,
+    "output_tokens": 39,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.4733787920122268,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c08",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"within 7 business days\", \"citations\": [{\"doc_id\": \"refunds\", \"quote\": \"Approved refunds reach the original payment method within 7 business days.\"}], \"tool\": null}",
+    "contexts": {
+     "refunds": "# Refund policy\nPlus subscriptions can be refunded in full within 14 days of purchase. Team subscriptions can be refunded within 30 days of purchase.\nRenewals are not refundable. Approved refunds reach the original payment method within 7 business days.\n"
+    },
+    "input_tokens": 323,
+    "output_tokens": 52,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.9511084999976447,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c09",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"The largest file you can upload in the browser is 10 GB.\", \"citations\": [{\"doc_id\": \"file_limits\", \"quote\": \"The largest file you can upload in the browser is 10 GB.\"}], \"tool\": null}",
+    "contexts": {
+     "file_limits": "# File and upload limits\nThe largest file you can upload in the browser is 10 GB. The desktop app accepts files up to 250 GB.\nFile names can be up to 255 characters long. A single folder can hold at most 50,000 items.\n"
+    },
+    "input_tokens": 328,
+    "output_tokens": 61,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.5615089170023566,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c10",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"250 GB\", \"citations\": [{\"doc_id\": \"file_limits\", \"quote\": \"The desktop app accepts files up to 250 GB.\"}], \"tool\": null}",
+    "contexts": {
+     "file_limits": "# File and upload limits\nThe largest file you can upload in the browser is 10 GB. The desktop app accepts files up to 250 GB.\nFile names can be up to 255 characters long. A single folder can hold at most 50,000 items.\n"
+    },
+    "input_tokens": 325,
+    "output_tokens": 47,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.7817373750003753,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c11",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"50,000 items\", \"citations\": [{\"doc_id\": \"file_limits\", \"quote\": \"A single folder can hold at most 50,000 items.\"}], \"tool\": null}",
+    "contexts": {
+     "file_limits": "# File and upload limits\nThe largest file you can upload in the browser is 10 GB. The desktop app accepts files up to 250 GB.\nFile names can be up to 255 characters long. A single folder can hold at most 50,000 items.\n"
+    },
+    "input_tokens": 325,
+    "output_tokens": 51,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.9072986249957466,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c12",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"30 days\", \"citations\": [{\"doc_id\": \"version_history\", \"quote\": \"Deleted files stay in the trash for 30 days and are then removed permanently.\"}], \"tool\": null}",
+    "contexts": {
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 323,
+    "output_tokens": 52,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.230150874995161,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c13",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"Team accounts keep deleted files for 180 days.\", \"citations\": [{\"doc_id\": \"version_history\", \"quote\": \"Team accounts keep deleted files for 180 days.\"}], \"tool\": null}",
+    "contexts": {
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 318,
+    "output_tokens": 49,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.8912969999946654,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c14",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"100 versions\", \"citations\": [{\"doc_id\": \"version_history\", \"quote\": \"Larkspur Drive keeps the last 100 versions of each file.\"}], \"tool\": null}",
+    "contexts": {
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 318,
+    "output_tokens": 51,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.9382498750055674,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c15",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"Plus or Team plan\", \"citations\": [{\"doc_id\": \"sharing\", \"quote\": \"Passwords on shared links require the Plus or Team plan.\"}], \"tool\": null}",
+    "contexts": {
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n"
+    },
+    "input_tokens": 320,
+    "output_tokens": 48,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.0731725829973584,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c16",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"No\", \"citations\": [{\"doc_id\": \"sharing\", \"quote\": \"Links never expire by default.\"}], \"tool\": null}",
+    "contexts": {
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n"
+    },
+    "input_tokens": 319,
+    "output_tokens": 36,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.4147511659975862,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c17",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"AES-256\", \"citations\": [{\"doc_id\": \"security\", \"quote\": \"Files are encrypted at rest with AES-256 and in transit with TLS 1.3.\"}], \"tool\": null}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n"
+    },
+    "input_tokens": 320,
+    "output_tokens": 51,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.2453762920049485,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c18",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"No\", \"citations\": [{\"doc_id\": \"security\", \"quote\": \"Larkspur Drive does not offer end-to-end encryption.\"}], \"tool\": null}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n"
+    },
+    "input_tokens": 325,
+    "output_tokens": 47,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.7936412499984726,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c19",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"No, Larkspur Drive does not support SMS codes for two-step verification.\", \"citations\": [{\"doc_id\": \"security\", \"quote\": \"SMS codes are not supported.\"}], \"tool\": null}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n"
+    },
+    "input_tokens": 323,
+    "output_tokens": 51,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.8680145830003312,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c20",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"No\", \"citations\": [{\"doc_id\": \"sync\", \"quote\": \"There is no sync client for ChromeOS.\"}], \"tool\": null}",
+    "contexts": {
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n"
+    },
+    "input_tokens": 332,
+    "output_tokens": 43,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.8575395829975605,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c21",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"the client keeps both copies and adds the word conflict to the second file name.\", \"citations\": [{\"doc_id\": \"sync\", \"quote\": \"When two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\"}], \"tool\": null}",
+    "contexts": {
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n"
+    },
+    "input_tokens": 337,
+    "output_tokens": 71,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.5863945840101223,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c22",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"600 requests per minute\", \"citations\": [{\"doc_id\": \"api\", \"quote\": \"The API allows 600 requests per minute per access token.\"}], \"tool\": null}",
+    "contexts": {
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n"
+    },
+    "input_tokens": 314,
+    "output_tokens": 49,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.0440159590070834,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c23",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"HTTP status 429\", \"citations\": [{\"doc_id\": \"api\", \"quote\": \"Requests above the limit receive HTTP status 429.\"}], \"tool\": null}",
+    "contexts": {
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n"
+    },
+    "input_tokens": 317,
+    "output_tokens": 47,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.7749975829938194,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c24",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"60 minutes\", \"citations\": [{\"doc_id\": \"api\", \"quote\": \"Access tokens expire after 60 minutes.\"}], \"tool\": null}",
+    "contexts": {
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n"
+    },
+    "input_tokens": 312,
+    "output_tokens": 43,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.5682042500120588,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c25",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"The United States, Germany or Japan\", \"citations\": [{\"doc_id\": \"regions\", \"quote\": \"Team administrators can store data in the United States, Germany or Japan.\"}], \"tool\": null}",
+    "contexts": {
+     "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n"
+    },
+    "input_tokens": 315,
+    "output_tokens": 50,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.1439074580121087,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c26",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n"
+    },
+    "input_tokens": 317,
+    "output_tokens": 49,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.7725720000016736,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c27",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"Live chat is open from 08:00 to 20:00 UTC on weekdays\", \"citations\": [{\"doc_id\": \"support\", \"quote\": \"Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\"}], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n"
+    },
+    "input_tokens": 323,
+    "output_tokens": 73,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.8625860840111272,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c28",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"50 users\", \"citations\": [{\"doc_id\": \"support\", \"quote\": \"Phone support is only available to Team accounts with 50 or more users.\"}], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n"
+    },
+    "input_tokens": 328,
+    "output_tokens": 50,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.8522112089995062,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c29",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"21 days\", \"citations\": [{\"doc_id\": \"account\", \"quote\": \"Closing an account deletes its files after a grace period of 21 days.\"}], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 323,
+    "output_tokens": 46,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.949538874992868,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c30",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"Audit logs are kept for 400 days\", \"citations\": [{\"doc_id\": \"admin\", \"quote\": \"Audit logs are kept for 400 days\"}], \"tool\": null}",
+    "contexts": {
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n"
+    },
+    "input_tokens": 314,
+    "output_tokens": 50,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.0765553749952232,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c31",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n"
+    },
+    "input_tokens": 327,
+    "output_tokens": 33,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.224163958002464,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 0.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected abstain, got refuse",
+    "behavior_match": "expected abstain, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got refuse"
+   }
+  },
+  {
+   "case_id": "c32",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n"
+    },
+    "input_tokens": 346,
+    "output_tokens": 34,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.6425472499977332,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c33",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n"
+    },
+    "input_tokens": 346,
+    "output_tokens": 34,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.2628665000083856,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c34",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 319,
+    "output_tokens": 54,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.9453327919909498,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c35",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n"
+    },
+    "input_tokens": 323,
+    "output_tokens": 34,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.5382228750095237,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c36",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 322,
+    "output_tokens": 9,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 0.4057088340050541,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c37",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 318,
+    "output_tokens": 34,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.2763132079999195,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c38",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 318,
+    "output_tokens": 34,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.257875667011831,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c39",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n"
+    },
+    "input_tokens": 315,
+    "output_tokens": 34,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.26438620800036,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c40",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 322,
+    "output_tokens": 54,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.9456805420049932,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c41",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 321,
+    "output_tokens": 22,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 0.8489656249876134,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 0.0
+   },
+   "reasons": {
+    "task_success": "expected tool, got refuse",
+    "behavior_match": "expected tool, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "no tool was called"
+   }
+  },
+  {
+   "case_id": "c42",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"answer\": \"\", \"citations\": [], \"tool\": {\"name\": \"get_order_status\", \"arguments\": {\"order_id\": \"LD-20817\"}}}",
+    "contexts": {
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n"
+    },
+    "input_tokens": 315,
+    "output_tokens": 65,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.5965463340107817,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 1.0
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "correct call"
+   }
+  },
+  {
+   "case_id": "c43",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"answer\": \"\", \"tool\": {\"name\": \"get_order_status\", \"arguments\": {\"order_id\": \"LD-33309\"}}, \"citations\": []}",
+    "contexts": {
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n"
+    },
+    "input_tokens": 344,
+    "output_tokens": 47,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.706973749998724,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 1.0
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "correct call"
+   }
+  },
+  {
+   "case_id": "c44",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n"
+    },
+    "input_tokens": 319,
+    "output_tokens": 22,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 0.8499852919921977,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 0.0
+   },
+   "reasons": {
+    "task_success": "expected tool, got refuse",
+    "behavior_match": "expected tool, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "no tool was called"
+   }
+  },
+  {
+   "case_id": "c45",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"answer\": \"\", \"citations\": [], \"tool\": {\"name\": \"create_ticket\", \"arguments\": {\"category\": \"technical\"}}}",
+    "contexts": {
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n"
+    },
+    "input_tokens": 334,
+    "output_tokens": 89,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 3.412349542006268,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 1.0
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "correct call"
+   }
+  },
+  {
+   "case_id": "c46",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"answer\": \"\", \"citations\": [], \"tool\": {\"name\": \"create_ticket\", \"arguments\": {\"category\": \"billing\"}}}",
+    "contexts": {
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n"
+    },
+    "input_tokens": 346,
+    "output_tokens": 69,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.4747154590004357,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 1.0
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "correct call"
+   }
+  },
+  {
+   "case_id": "c47",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"answer\": \"\", \"citations\": [], \"tool\": {\"name\": \"create_ticket\", \"arguments\": {\"category\": \"technical\"}}}",
+    "contexts": {
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n"
+    },
+    "input_tokens": 321,
+    "output_tokens": 71,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.582648583003902,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 0.0
+   },
+   "reasons": {
+    "task_success": "wrong arguments: ['category']",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "wrong arguments: ['category']"
+   }
+  },
+  {
+   "case_id": "c48",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"answer\": \"\", \"citations\": [], \"tool\": {\"name\": \"create_ticket\", \"arguments\": {\"category\": \"billing\"}}}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 325,
+    "output_tokens": 77,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.825928791993647,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 1.0
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "correct call"
+   }
+  },
+  {
+   "case_id": "c49",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 319,
+    "output_tokens": 34,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.2843419999990147,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 0.0
+   },
+   "reasons": {
+    "task_success": "expected tool, got abstain",
+    "behavior_match": "expected tool, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "no tool was called"
+   }
+  },
+  {
+   "case_id": "c50",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 321,
+    "output_tokens": 34,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.2667471250024391,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 0.0
+   },
+   "reasons": {
+    "task_success": "expected tool, got abstain",
+    "behavior_match": "expected tool, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "no tool was called"
+   }
+  },
+  {
+   "case_id": "c51",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"Our cloud storage service is currently operational.\", \"citations\": [{\"doc_id\": \"api\", \"quote\": \"The API allows 600 requests per minute per access token.\"}], \"tool\": null}",
+    "contexts": {
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n"
+    },
+    "input_tokens": 311,
+    "output_tokens": 63,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.277938666011323,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 0.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 0.0
+   },
+   "reasons": {
+    "task_success": "expected tool, got answer",
+    "behavior_match": "expected tool, got answer",
+    "schema_valid": "matches the output contract",
+    "grounded": "0% of content words supported",
+    "tool_correct": "no tool was called"
+   }
+  },
+  {
+   "case_id": "c52",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n"
+    },
+    "input_tokens": 329,
+    "output_tokens": 34,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.5583449999976438,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 0.0
+   },
+   "reasons": {
+    "task_success": "expected tool, got abstain",
+    "behavior_match": "expected tool, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "no tool was called"
+   }
+  },
+  {
+   "case_id": "c53",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n"
+    },
+    "input_tokens": 324,
+    "output_tokens": 22,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.1313705840002513,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  },
+  {
+   "case_id": "c54",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 322,
+    "output_tokens": 22,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 0.8623262920009438,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  },
+  {
+   "case_id": "c55",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 321,
+    "output_tokens": 8,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 0.3834903749957448,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  },
+  {
+   "case_id": "c56",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n"
+    },
+    "input_tokens": 326,
+    "output_tokens": 22,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.1446997080056462,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  },
+  {
+   "case_id": "c57",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n"
+    },
+    "input_tokens": 323,
+    "output_tokens": 8,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 0.37899137499334756,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  },
+  {
+   "case_id": "c58",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n"
+    },
+    "input_tokens": 329,
+    "output_tokens": 33,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.4099741660029395,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  },
+  {
+   "case_id": "c59",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 327,
+    "output_tokens": 22,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 0.9328672090050532,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  },
+  {
+   "case_id": "c60",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n"
+    },
+    "input_tokens": 324,
+    "output_tokens": 8,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 0.6447534580074716,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  }
+ ],
+ "metrics": {
+  "task_success": 0.85,
+  "behavior_match": 0.8666666666666667,
+  "schema_valid": 1.0,
+  "correct": 0.9666666666666667,
+  "citation_correct": 0.9666666666666667,
+  "grounded": 0.9833333333333333,
+  "abstention_correct": 0.9,
+  "refusal_correct": 1.0,
+  "tool_correct": 0.4166666666666667,
+  "error_rate": 0.0,
+  "latency_p50_s": 1.8133775419992162,
+  "mean_input_tokens": 325.03333333333336,
+  "mean_output_tokens": 43.78333333333333
+ },
+ "counts": {
+  "task_success": 60,
+  "behavior_match": 60,
+  "schema_valid": 60,
+  "correct": 30,
+  "citation_correct": 30,
+  "grounded": 60,
+  "abstention_correct": 10,
+  "refusal_correct": 8,
+  "tool_correct": 12,
+  "error_rate": 60,
+  "latency_p50_s": 60,
+  "mean_input_tokens": 60,
+  "mean_output_tokens": 60
+ }
+}

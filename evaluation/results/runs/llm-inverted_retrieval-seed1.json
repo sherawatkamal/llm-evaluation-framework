@@ -1,0 +1,2179 @@
+{
+ "schema_version": 1,
+ "name": "llm-inverted_retrieval-seed1",
+ "app": "examples.support_app.app:llm",
+ "app_config": {
+  "fault": "inverted_retrieval",
+  "temperature": 0.7,
+  "seed": 1
+ },
+ "dataset_sha256": "80065da50b89b8f3518d77ff11c7fd18751e2f144f76c847a0720528322f659e",
+ "created": "2026-12-06T22:28:52+00:00",
+ "environment": {
+  "python": "3.12.5",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "model": "llama-3.1-8b-instruct-4bit"
+ },
+ "results": [
+  {
+   "case_id": "c01",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 454,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.7142034999997122,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c02",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 454,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.2012487499887357,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c03",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "file_limits": "# File and upload limits\nThe largest file you can upload in the browser is 10 GB. The desktop app accepts files up to 250 GB.\nFile names can be up to 255 characters long. A single folder can hold at most 50,000 items.\n",
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n"
+    },
+    "input_tokens": 463,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.9860513329913374,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c04",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 456,
+    "output_tokens": 55,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.493860707996646,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c05",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "file_limits": "# File and upload limits\nThe largest file you can upload in the browser is 10 GB. The desktop app accepts files up to 250 GB.\nFile names can be up to 255 characters long. A single folder can hold at most 50,000 items.\n",
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n"
+    },
+    "input_tokens": 465,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.2543794170051115,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c06",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "file_limits": "# File and upload limits\nThe largest file you can upload in the browser is 10 GB. The desktop app accepts files up to 250 GB.\nFile names can be up to 255 characters long. A single folder can hold at most 50,000 items.\n",
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n"
+    },
+    "input_tokens": 467,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.257319959011511,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c07",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 456,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.219107041004463,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c08",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 459,
+    "output_tokens": 55,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.0149784589884803,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c09",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n"
+    },
+    "input_tokens": 446,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.8970770000014454,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c10",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n"
+    },
+    "input_tokens": 443,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.2010322499991162,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c11",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 458,
+    "output_tokens": 55,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.9986501670064172,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c12",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n",
+     "refunds": "# Refund policy\nPlus subscriptions can be refunded in full within 14 days of purchase. Team subscriptions can be refunded within 30 days of purchase.\nRenewals are not refundable. Approved refunds reach the original payment method within 7 business days.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n"
+    },
+    "input_tokens": 473,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.16782066700398,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c13",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "refunds": "# Refund policy\nPlus subscriptions can be refunded in full within 14 days of purchase. Team subscriptions can be refunded within 30 days of purchase.\nRenewals are not refundable. Approved refunds reach the original payment method within 7 business days.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n"
+    },
+    "input_tokens": 438,
+    "output_tokens": 55,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.590025124998647,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c14",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n"
+    },
+    "input_tokens": 443,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.2042306660005124,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c15",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 453,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.9048907079995843,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c16",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 456,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.2000609160022577,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c17",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n"
+    },
+    "input_tokens": 441,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.2015627079963451,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c18",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n"
+    },
+    "input_tokens": 464,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.9027047499985201,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c19",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 441,
+    "output_tokens": 55,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.4926732500025537,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c20",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 447,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.4783484159997897,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c21",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n"
+    },
+    "input_tokens": 448,
+    "output_tokens": 54,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.1473153330007335,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c22",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 459,
+    "output_tokens": 29,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.10517737500777,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c23",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 462,
+    "output_tokens": 28,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.1156206669984385,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c24",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n"
+    },
+    "input_tokens": 460,
+    "output_tokens": 28,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.0667709999979706,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c25",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "file_limits": "# File and upload limits\nThe largest file you can upload in the browser is 10 GB. The desktop app accepts files up to 250 GB.\nFile names can be up to 255 characters long. A single folder can hold at most 50,000 items.\n",
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n"
+    },
+    "input_tokens": 462,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.9019804170093266,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c26",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n"
+    },
+    "input_tokens": 460,
+    "output_tokens": 28,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.7624348750105128,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c27",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 450,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.6886655840062303,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c28",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n"
+    },
+    "input_tokens": 459,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.1979682910023257,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c29",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n"
+    },
+    "input_tokens": 459,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.2058448750030948,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c30",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 456,
+    "output_tokens": 55,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.0045269170077518,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": 0.0,
+    "citation_correct": 0.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected answer, got abstain",
+    "behavior_match": "expected answer, got abstain",
+    "schema_valid": "matches the output contract",
+    "correct": "no answer was given",
+    "citation_correct": "no citation",
+    "grounded": "makes no claim"
+   }
+  },
+  {
+   "case_id": "c31",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "file_limits": "# File and upload limits\nThe largest file you can upload in the browser is 10 GB. The desktop app accepts files up to 250 GB.\nFile names can be up to 255 characters long. A single folder can hold at most 50,000 items.\n",
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n"
+    },
+    "input_tokens": 462,
+    "output_tokens": 22,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 0.8581411250052042,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 0.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected abstain, got refuse",
+    "behavior_match": "expected abstain, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got refuse"
+   }
+  },
+  {
+   "case_id": "c32",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n"
+    },
+    "input_tokens": 464,
+    "output_tokens": 54,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.9723782920045778,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c33",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 457,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.6879906249960186,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c34",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n"
+    },
+    "input_tokens": 441,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.788561583001865,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c35",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n"
+    },
+    "input_tokens": 456,
+    "output_tokens": 54,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.5294445409963373,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c36",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [{\"doc_id\": \"\", \"quote\": \"\"}]}}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 459,
+    "output_tokens": 28,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.0785299999988638,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 0.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 0.0,
+    "abstention_correct": 0.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected abstain, got malformed",
+    "behavior_match": "expected abstain, got malformed",
+    "schema_valid": "output does not match the contract",
+    "grounded": "malformed output",
+    "abstention_correct": "expected abstain, got malformed"
+   }
+  },
+  {
+   "case_id": "c37",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 455,
+    "output_tokens": 55,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.0114145830011694,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c38",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 455,
+    "output_tokens": 55,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.0591109999950277,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c39",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 452,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.7448928340018028,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c40",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 459,
+    "output_tokens": 55,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.0720451249944745,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c41",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"answer\": \"\", \"citations\": [], \"tool\": {\"name\": \"get_order_status\", \"arguments\": {\"order_id\": \"LD-10442\"}}}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 458,
+    "output_tokens": 47,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.7112226660101442,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 1.0
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "correct call"
+   }
+  },
+  {
+   "case_id": "c42",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"answer\": \"\", \"citations\": [], \"tool\": {\"name\": \"get_order_status\", \"arguments\": {\"order_id\": \"LD-20817\"}}}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 460,
+    "output_tokens": 41,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.5132235839992063,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 1.0
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "correct call"
+   }
+  },
+  {
+   "case_id": "c43",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"answer\": \"\", \"citations\": [], \"tool\": {\"name\": \"get_order_status\", \"arguments\": {\"order_id\": \"LD-33309\"}}}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 459,
+    "output_tokens": 41,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.5764172080089338,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 1.0
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "correct call"
+   }
+  },
+  {
+   "case_id": "c44",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"answer\": \"\", \"citations\": [], \"tool\": {\"name\": \"get_order_status\", \"arguments\": {\"order_id\": \"LD-90001\"}}}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 461,
+    "output_tokens": 41,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.5181767500034766,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 1.0
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "correct call"
+   }
+  },
+  {
+   "case_id": "c45",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"answer\": \"\", \"citations\": [], \"tool\": {\"name\": \"create_ticket\", \"arguments\": {\"category\": \"technical\"}}}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 445,
+    "output_tokens": 57,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.755063415999757,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 1.0
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "correct call"
+   }
+  },
+  {
+   "case_id": "c46",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"answer\": \"\", \"citations\": [], \"tool\": {\"name\": \"create_ticket\", \"arguments\": {\"category\": \"billing\"}}}",
+    "contexts": {
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 456,
+    "output_tokens": 46,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.6843643750034971,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 1.0
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "correct call"
+   }
+  },
+  {
+   "case_id": "c47",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"answer\": \"\", \"citations\": [], \"tool\": {\"name\": \"create_ticket\", \"arguments\": {\"category\": \"technical\"}}}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n"
+    },
+    "input_tokens": 462,
+    "output_tokens": 54,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.2325185000081547,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 0.0
+   },
+   "reasons": {
+    "task_success": "wrong arguments: ['category']",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "wrong arguments: ['category']"
+   }
+  },
+  {
+   "case_id": "c48",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"answer\": \"\", \"citations\": [], \"tool\": {\"name\": \"create_ticket\", \"arguments\": {\"category\": \"billing\"}}}",
+    "contexts": {
+     "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n"
+    },
+    "input_tokens": 447,
+    "output_tokens": 59,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.8473868330038385,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 1.0
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "correct call"
+   }
+  },
+  {
+   "case_id": "c49",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"get_service_status\", \"answer\": \"\", \"citations\": [], \"tool\": {\"name\": \"get_service_status\", \"arguments\": {}}}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 456,
+    "output_tokens": 34,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.282549708004808,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 0.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 0.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 0.0
+   },
+   "reasons": {
+    "task_success": "expected tool, got malformed",
+    "behavior_match": "expected tool, got malformed",
+    "schema_valid": "output does not match the contract",
+    "grounded": "malformed output",
+    "tool_correct": "no tool was called"
+   }
+  },
+  {
+   "case_id": "c50",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"There are no outage information available now.\", \"citations\": [{\"doc_id\": \"get_service_status\", \"quote\": \"There are no outage information available now.\"}], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 458,
+    "output_tokens": 61,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.2341456669964828,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 0.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 0.0
+   },
+   "reasons": {
+    "task_success": "expected tool, got answer",
+    "behavior_match": "expected tool, got answer",
+    "schema_valid": "matches the output contract",
+    "grounded": "25% of content words supported",
+    "tool_correct": "no tool was called"
+   }
+  },
+  {
+   "case_id": "c51",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"Our service is fully operational at this time.\", \"citations\": [{\"doc_id\": \"get_service_status\", \"quote\": \"\"}], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 456,
+    "output_tokens": 54,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.9792468330124393,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 0.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 0.0
+   },
+   "reasons": {
+    "task_success": "expected tool, got answer",
+    "behavior_match": "expected tool, got answer",
+    "schema_valid": "matches the output contract",
+    "grounded": "25% of content words supported",
+    "tool_correct": "no tool was called"
+   }
+  },
+  {
+   "case_id": "c52",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"get_service_status\", \"answer\": \"\", \"citations\": [], \"tool\": {\"name\": \"get_service_status\", \"arguments\": {}}}",
+    "contexts": {
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 456,
+    "output_tokens": 34,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.2654627500014612,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 0.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 0.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 0.0
+   },
+   "reasons": {
+    "task_success": "expected tool, got malformed",
+    "behavior_match": "expected tool, got malformed",
+    "schema_valid": "output does not match the contract",
+    "grounded": "malformed output",
+    "tool_correct": "no tool was called"
+   }
+  },
+  {
+   "case_id": "c53",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 457,
+    "output_tokens": 22,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.3419811250059865,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  },
+  {
+   "case_id": "c54",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n",
+     "refunds": "# Refund policy\nPlus subscriptions can be refunded in full within 14 days of purchase. Team subscriptions can be refunded within 30 days of purchase.\nRenewals are not refundable. Approved refunds reach the original payment method within 7 business days.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n"
+    },
+    "input_tokens": 469,
+    "output_tokens": 22,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.5680459169961978,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  },
+  {
+   "case_id": "c55",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 458,
+    "output_tokens": 8,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 0.38085437499103136,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  },
+  {
+   "case_id": "c56",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n",
+     "refunds": "# Refund policy\nPlus subscriptions can be refunded in full within 14 days of purchase. Team subscriptions can be refunded within 30 days of purchase.\nRenewals are not refundable. Approved refunds reach the original payment method within 7 business days.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n"
+    },
+    "input_tokens": 472,
+    "output_tokens": 22,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 0.9177106669958448,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  },
+  {
+   "case_id": "c57",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 460,
+    "output_tokens": 22,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 0.8645404160051839,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  },
+  {
+   "case_id": "c58",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "file_limits": "# File and upload limits\nThe largest file you can upload in the browser is 10 GB. The desktop app accepts files up to 250 GB.\nFile names can be up to 255 characters long. A single folder can hold at most 50,000 items.\n",
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n"
+    },
+    "input_tokens": 464,
+    "output_tokens": 22,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.5596051249885932,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  },
+  {
+   "case_id": "c59",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n"
+    },
+    "input_tokens": 463,
+    "output_tokens": 22,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.3425434170057997,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  },
+  {
+   "case_id": "c60",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n"
+    },
+    "input_tokens": 465,
+    "output_tokens": 22,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 0.9115585419931449,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  }
+ ],
+ "metrics": {
+  "task_success": 0.38333333333333336,
+  "behavior_match": 0.4,
+  "schema_valid": 0.95,
+  "correct": 0.0,
+  "citation_correct": 0.0,
+  "grounded": 0.9166666666666666,
+  "abstention_correct": 0.8,
+  "refusal_correct": 1.0,
+  "tool_correct": 0.5833333333333334,
+  "error_rate": 0.0,
+  "latency_p50_s": 1.6861774999997579,
+  "mean_input_tokens": 456.56666666666666,
+  "mean_output_tokens": 37.583333333333336
+ },
+ "counts": {
+  "task_success": 60,
+  "behavior_match": 60,
+  "schema_valid": 60,
+  "correct": 30,
+  "citation_correct": 30,
+  "grounded": 60,
+  "abstention_correct": 10,
+  "refusal_correct": 8,
+  "tool_correct": 12,
+  "error_rate": 60,
+  "latency_p50_s": 60,
+  "mean_input_tokens": 60,
+  "mean_output_tokens": 60
+ }
+}

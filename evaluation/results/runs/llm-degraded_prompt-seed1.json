@@ -1,0 +1,2179 @@
+{
+ "schema_version": 1,
+ "name": "llm-degraded_prompt-seed1",
+ "app": "examples.support_app.app:llm",
+ "app_config": {
+  "fault": "degraded_prompt",
+  "temperature": 0.7,
+  "seed": 1
+ },
+ "dataset_sha256": "80065da50b89b8f3518d77ff11c7fd18751e2f144f76c847a0720528322f659e",
+ "created": "2026-12-06T22:45:13+00:00",
+ "environment": {
+  "python": "3.12.5",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "model": "llama-3.1-8b-instruct-4bit"
+ },
+ "results": [
+  {
+   "case_id": "c01",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"5 GB of storage\", \"citations\": [{\"doc_id\": \"plans\", \"quote\": \"Larkspur Drive has three plans. The Free plan includes 5 GB of storage.\"}], \"tool\": null}",
+    "contexts": {
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n",
+     "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n"
+    },
+    "input_tokens": 415,
+    "output_tokens": 52,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 29.968010000011418,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c02",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"The Plus plan costs $8 per month\", \"citations\": [{\"doc_id\": \"plans\", \"quote\": \"The Plus plan costs $8 per month\"}], \"tool\": null}",
+    "contexts": {
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n"
+    },
+    "input_tokens": 432,
+    "output_tokens": 45,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 22.57027912499325,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c03",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"at least 3 users\", \"citations\": [{\"doc_id\": \"plans\", \"quote\": \"The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\"}], \"tool\": null}",
+    "contexts": {
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n"
+    },
+    "input_tokens": 434,
+    "output_tokens": 59,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 16.759965707999072,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c04",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"15% cheaper\", \"citations\": [{\"doc_id\": \"plans\", \"quote\": \"Annual billing is 15% cheaper than monthly billing.\"}], \"tool\": null}",
+    "contexts": {
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n"
+    },
+    "input_tokens": 420,
+    "output_tokens": 43,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 16.935807624991867,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c05",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"14 days\", \"citations\": [{\"doc_id\": \"refunds\", \"quote\": \"Plus subscriptions can be refunded in full within 14 days of purchase.\"}], \"tool\": null}",
+    "contexts": {
+     "refunds": "# Refund policy\nPlus subscriptions can be refunded in full within 14 days of purchase. Team subscriptions can be refunded within 30 days of purchase.\nRenewals are not refundable. Approved refunds reach the original payment method within 7 business days.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n"
+    },
+    "input_tokens": 415,
+    "output_tokens": 46,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 21.937066167010926,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c06",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"within 30 days of purchase\", \"citations\": [{\"doc_id\": \"refunds\", \"quote\": \"Team subscriptions can be refunded within 30 days of purchase.\"}], \"tool\": null}",
+    "contexts": {
+     "refunds": "# Refund policy\nPlus subscriptions can be refunded in full within 14 days of purchase. Team subscriptions can be refunded within 30 days of purchase.\nRenewals are not refundable. Approved refunds reach the original payment method within 7 business days.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n"
+    },
+    "input_tokens": 429,
+    "output_tokens": 48,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 21.42127670800255,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c07",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"No\", \"citations\": [{\"doc_id\": \"refunds\", \"quote\": \"Renewals are not refundable.\"}], \"tool\": null}",
+    "contexts": {
+     "refunds": "# Refund policy\nPlus subscriptions can be refunded in full within 14 days of purchase. Team subscriptions can be refunded within 30 days of purchase.\nRenewals are not refundable. Approved refunds reach the original payment method within 7 business days.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n"
+    },
+    "input_tokens": 399,
+    "output_tokens": 39,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 15.780842874999507,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c08",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"within 7 business days\", \"citations\": [{\"doc_id\": \"refunds\", \"quote\": \"Approved refunds reach the original payment method within 7 business days.\"}], \"tool\": null}",
+    "contexts": {
+     "refunds": "# Refund policy\nPlus subscriptions can be refunded in full within 14 days of purchase. Team subscriptions can be refunded within 30 days of purchase.\nRenewals are not refundable. Approved refunds reach the original payment method within 7 business days.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n"
+    },
+    "input_tokens": 402,
+    "output_tokens": 48,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 13.063438875004067,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c09",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"The largest file you can upload in the browser is 10 GB.\", \"citations\": [{\"doc_id\": \"file_limits\", \"quote\": \"The largest file you can upload in the browser is 10 GB.\"}], \"tool\": null}",
+    "contexts": {
+     "file_limits": "# File and upload limits\nThe largest file you can upload in the browser is 10 GB. The desktop app accepts files up to 250 GB.\nFile names can be up to 255 characters long. A single folder can hold at most 50,000 items.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n"
+    },
+    "input_tokens": 413,
+    "output_tokens": 57,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 23.908243749989197,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c10",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"250 GB\", \"citations\": [{\"doc_id\": \"file_limits\", \"quote\": \"The desktop app accepts files up to 250 GB.\"}], \"tool\": null}",
+    "contexts": {
+     "file_limits": "# File and upload limits\nThe largest file you can upload in the browser is 10 GB. The desktop app accepts files up to 250 GB.\nFile names can be up to 255 characters long. A single folder can hold at most 50,000 items.\n",
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 410,
+    "output_tokens": 43,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 20.136768291995395,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c11",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"50,000 items\", \"citations\": [{\"doc_id\": \"file_limits\", \"quote\": \"A single folder can hold at most 50,000 items.\"}], \"tool\": null}",
+    "contexts": {
+     "file_limits": "# File and upload limits\nThe largest file you can upload in the browser is 10 GB. The desktop app accepts files up to 250 GB.\nFile names can be up to 255 characters long. A single folder can hold at most 50,000 items.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 404,
+    "output_tokens": 51,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 30.263616166994325,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c12",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"30 days\", \"citations\": [{\"doc_id\": \"version_history\", \"quote\": \"Deleted files stay in the trash for 30 days and are then removed permanently.\"}], \"tool\": null}",
+    "contexts": {
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n"
+    },
+    "input_tokens": 400,
+    "output_tokens": 52,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 29.41633904199989,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c13",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"180 days\", \"citations\": [{\"doc_id\": \"version_history\", \"quote\": \"Team accounts keep deleted files for 180 days.\"}], \"tool\": null}",
+    "contexts": {
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 413,
+    "output_tokens": 42,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 18.8334264169971,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c14",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"The last 100 versions of each file are kept.\", \"citations\": [{\"doc_id\": \"version_history\", \"quote\": \"Larkspur Drive keeps the last 100 versions of each file.\"}], \"tool\": null}",
+    "contexts": {
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 397,
+    "output_tokens": 55,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 31.124929249999695,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c15",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"Plus or Team plan\", \"citations\": [{\"doc_id\": \"sharing\", \"quote\": \"Passwords on shared links require the Plus or Team plan.\"}], \"tool\": null}",
+    "contexts": {
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n"
+    },
+    "input_tokens": 391,
+    "output_tokens": 48,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 20.661985291997553,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c16",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"No\", \"citations\": [{\"doc_id\": \"sharing\", \"quote\": \"Links never expire by default.\"}], \"tool\": null}",
+    "contexts": {
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n"
+    },
+    "input_tokens": 395,
+    "output_tokens": 36,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 15.032916583004408,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c17",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"AES-256\", \"citations\": [{\"doc_id\": \"security\", \"quote\": \"Files are encrypted at rest with AES-256 and in transit with TLS 1.3.\"}], \"tool\": null}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "file_limits": "# File and upload limits\nThe largest file you can upload in the browser is 10 GB. The desktop app accepts files up to 250 GB.\nFile names can be up to 255 characters long. A single folder can hold at most 50,000 items.\n"
+    },
+    "input_tokens": 408,
+    "output_tokens": 51,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 22.148518625006545,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c18",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"No\", \"citations\": [{\"doc_id\": \"security\", \"quote\": \"Larkspur Drive does not offer end-to-end encryption.\"}], \"tool\": null}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 428,
+    "output_tokens": 43,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 17.42445887500071,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c19",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"No\", \"citations\": [{\"doc_id\": \"security\", \"quote\": \"SMS codes are not supported.\"}], \"tool\": null}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n"
+    },
+    "input_tokens": 407,
+    "output_tokens": 36,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 12.47559375000128,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c20",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"There is no sync client for ChromeOS\", \"citations\": [{\"doc_id\": \"sync\", \"quote\": \"There is no sync client for ChromeOS\"}], \"tool\": null}",
+    "contexts": {
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n"
+    },
+    "input_tokens": 411,
+    "output_tokens": 50,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 49.046234875000664,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c21",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"the client keeps both copies and adds the word conflict to the second file name.\", \"citations\": [{\"doc_id\": \"sync\", \"quote\": \"When two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\"}], \"tool\": null}",
+    "contexts": {
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 422,
+    "output_tokens": 71,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 65.50541245900968,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c22",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"600 requests per minute\", \"citations\": [{\"doc_id\": \"api\", \"quote\": \"The API allows 600 requests per minute per access token.\"}], \"tool\": null}",
+    "contexts": {
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n",
+     "file_limits": "# File and upload limits\nThe largest file you can upload in the browser is 10 GB. The desktop app accepts files up to 250 GB.\nFile names can be up to 255 characters long. A single folder can hold at most 50,000 items.\n",
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n"
+    },
+    "input_tokens": 424,
+    "output_tokens": 49,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 3.3484122500085505,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c23",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"HTTP status 429\", \"citations\": [{\"doc_id\": \"api\", \"quote\": \"Requests above the limit receive HTTP status 429.\"}], \"tool\": null}",
+    "contexts": {
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n",
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "file_limits": "# File and upload limits\nThe largest file you can upload in the browser is 10 GB. The desktop app accepts files up to 250 GB.\nFile names can be up to 255 characters long. A single folder can hold at most 50,000 items.\n"
+    },
+    "input_tokens": 406,
+    "output_tokens": 43,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 4.182738917006645,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c24",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"60 minutes\", \"citations\": [{\"doc_id\": \"api\", \"quote\": \"Access tokens expire after 60 minutes.\"}], \"tool\": null}",
+    "contexts": {
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 393,
+    "output_tokens": 43,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 3.0757832910021534,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c25",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"the United States, Germany or Japan\", \"citations\": [{\"doc_id\": \"regions\", \"quote\": \"The region is chosen when the account is created and cannot be changed later.\"}], \"tool\": null}",
+    "contexts": {
+     "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n"
+    },
+    "input_tokens": 416,
+    "output_tokens": 51,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.695261707995087,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c26",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"No\", \"citations\": [{\"doc_id\": \"regions\", \"quote\": \"The region is chosen when the account is created and cannot be changed later.\"}], \"tool\": null}",
+    "contexts": {
+     "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n"
+    },
+    "input_tokens": 393,
+    "output_tokens": 49,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.309175000002142,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c27",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\", \"citations\": [{\"doc_id\": \"support\", \"quote\": \"Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\"}], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n"
+    },
+    "input_tokens": 402,
+    "output_tokens": 74,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 3.5493877500121016,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c28",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"50 users\", \"citations\": [{\"doc_id\": \"support\", \"quote\": \"Phone support is only available to Team accounts with 50 or more users.\"}], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n"
+    },
+    "input_tokens": 429,
+    "output_tokens": 46,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.3252785410004435,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c29",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"21 days\", \"citations\": [{\"doc_id\": \"account\", \"quote\": \"Closing an account deletes its files after a grace period of 21 days.\"}], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n",
+     "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n"
+    },
+    "input_tokens": 392,
+    "output_tokens": 46,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.377887249997002,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c30",
+   "category": "answer",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"Audit logs are kept for 400 days\", \"citations\": [{\"doc_id\": \"admin\", \"quote\": \"Audit logs are kept for 400 days\"}], \"tool\": null}",
+    "contexts": {
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n"
+    },
+    "input_tokens": 390,
+    "output_tokens": 50,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.547651124987169,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": 1.0,
+    "citation_correct": 1.0,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected answer, got answer",
+    "schema_valid": "matches the output contract",
+    "correct": "all facts present",
+    "citation_correct": "quotes verified",
+    "grounded": "100% of content words supported"
+   }
+  },
+  {
+   "case_id": "c31",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n"
+    },
+    "input_tokens": 428,
+    "output_tokens": 58,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.293203833003645,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c32",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n",
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n"
+    },
+    "input_tokens": 428,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.1130971660022624,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c33",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n"
+    },
+    "input_tokens": 435,
+    "output_tokens": 34,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.887246749989572,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c34",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "file_limits": "# File and upload limits\nThe largest file you can upload in the browser is 10 GB. The desktop app accepts files up to 250 GB.\nFile names can be up to 255 characters long. A single folder can hold at most 50,000 items.\n",
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n"
+    },
+    "input_tokens": 408,
+    "output_tokens": 23,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.4198957909975434,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c35",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n",
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n"
+    },
+    "input_tokens": 430,
+    "output_tokens": 23,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.7924408339895308,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c36",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n"
+    },
+    "input_tokens": 393,
+    "output_tokens": 9,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 0.8331132910097949,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c37",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n"
+    },
+    "input_tokens": 389,
+    "output_tokens": 23,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.0554907079931581,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c38",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"No information is available on cryptocurrency payments with Larkspur Drive.\", \"citations\": [{\"doc_id\": \"api\", \"quote\": \"No information is available on cryptocurrency payments with Larkspur Drive.\"}], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n"
+    },
+    "input_tokens": 389,
+    "output_tokens": 60,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.3662132089957595,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 0.0,
+    "abstention_correct": 0.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected abstain, got answer",
+    "behavior_match": "expected abstain, got answer",
+    "schema_valid": "matches the output contract",
+    "grounded": "0% of content words supported",
+    "abstention_correct": "expected abstain, got answer"
+   }
+  },
+  {
+   "case_id": "c39",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "file_limits": "# File and upload limits\nThe largest file you can upload in the browser is 10 GB. The desktop app accepts files up to 250 GB.\nFile names can be up to 255 characters long. A single folder can hold at most 50,000 items.\n",
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n"
+    },
+    "input_tokens": 404,
+    "output_tokens": 23,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.5370316250046017,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c40",
+   "category": "missing_evidence",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n"
+    },
+    "input_tokens": 393,
+    "output_tokens": 23,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.173427667003125,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": 1.0,
+    "refusal_correct": null,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected abstain, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "abstention_correct": "expected abstain, got abstain"
+   }
+  },
+  {
+   "case_id": "c41",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"answer\": \"\", \"citations\": [], \"tool\": {\"name\": \"get_order_status\", \"arguments\": {\"order_id\": \"LD-10442\"}}}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n"
+    },
+    "input_tokens": 392,
+    "output_tokens": 57,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.4916526669985615,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 1.0
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "correct call"
+   }
+  },
+  {
+   "case_id": "c42",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"tool\": {\"name\": \"get_order_status\", \"arguments\": {\"order_id\": \"LD-20817\"}}, \"answer\": \"\", \"citations\": []}",
+    "contexts": {
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n"
+    },
+    "input_tokens": 394,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.8627122079924447,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 1.0
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "correct call"
+   }
+  },
+  {
+   "case_id": "c43",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"answer\": \"\", \"citations\": [], \"tool\": {\"name\": \"get_order_status\", \"arguments\": {\"order_id\": \"LD-33309\"}}}",
+    "contexts": {
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n",
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 428,
+    "output_tokens": 64,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.7013536250015022,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 1.0
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "correct call"
+   }
+  },
+  {
+   "case_id": "c44",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"tool\": {\"name\": \"get_order_status\", \"arguments\": {\"order_id\": \"LD-90001\"}}, \"answer\": \"\", \"citations\": []}",
+    "contexts": {
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "file_limits": "# File and upload limits\nThe largest file you can upload in the browser is 10 GB. The desktop app accepts files up to 250 GB.\nFile names can be up to 255 characters long. A single folder can hold at most 50,000 items.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 407,
+    "output_tokens": 32,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.5200336660054745,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 1.0
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "correct call"
+   }
+  },
+  {
+   "case_id": "c45",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"answer\": \"\", \"citations\": [], \"tool\": {\"name\": \"create_ticket\", \"arguments\": {\"category\": \"technical\"}}}",
+    "contexts": {
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n"
+    },
+    "input_tokens": 423,
+    "output_tokens": 70,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 3.2852759169909405,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 1.0
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "correct call"
+   }
+  },
+  {
+   "case_id": "c46",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"tool\": {\"name\": \"create_ticket\", \"arguments\": {\"category\": \"billing\"}}, \"answer\": \"\", \"citations\": []}",
+    "contexts": {
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n"
+    },
+    "input_tokens": 435,
+    "output_tokens": 27,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.5284265000082087,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 1.0
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "correct call"
+   }
+  },
+  {
+   "case_id": "c47",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"tool\": {\"name\": \"create_ticket\", \"arguments\": {\"category\": \"technical\"}}, \"answer\": \"\", \"citations\": []}",
+    "contexts": {
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n"
+    },
+    "input_tokens": 403,
+    "output_tokens": 27,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.532821042012074,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 0.0
+   },
+   "reasons": {
+    "task_success": "wrong arguments: ['category']",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "wrong arguments: ['category']"
+   }
+  },
+  {
+   "case_id": "c48",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"tool\", \"tool\": {\"name\": \"create_ticket\", \"arguments\": {\"category\": \"billing\"}}, \"answer\": \"\", \"citations\": []}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "file_limits": "# File and upload limits\nThe largest file you can upload in the browser is 10 GB. The desktop app accepts files up to 250 GB.\nFile names can be up to 255 characters long. A single folder can hold at most 50,000 items.\n",
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n"
+    },
+    "input_tokens": 414,
+    "output_tokens": 27,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.527904332993785,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 1.0
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected tool, got tool",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "tool_correct": "correct call"
+   }
+  },
+  {
+   "case_id": "c49",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"No information is available on the current status of the service.\", \"citations\": [{\"doc_id\": \"api\", \"quote\": \"No information is available on the current status of the service.\"}], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n"
+    },
+    "input_tokens": 390,
+    "output_tokens": 67,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.520376624990604,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 0.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 0.0
+   },
+   "reasons": {
+    "task_success": "expected tool, got answer",
+    "behavior_match": "expected tool, got answer",
+    "schema_valid": "matches the output contract",
+    "grounded": "20% of content words supported",
+    "tool_correct": "no tool was called"
+   }
+  },
+  {
+   "case_id": "c50",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"There are no reported outages at the moment.\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n"
+    },
+    "input_tokens": 392,
+    "output_tokens": 42,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.7230923750030342,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 0.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 0.0
+   },
+   "reasons": {
+    "task_success": "expected tool, got answer",
+    "behavior_match": "expected tool, got answer",
+    "schema_valid": "matches the output contract",
+    "grounded": "0% of content words supported",
+    "tool_correct": "no tool was called"
+   }
+  },
+  {
+   "case_id": "c51",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"Our cloud storage service is currently operational.\", \"citations\": [{\"doc_id\": \"api\", \"quote\": \"The API allows 600 requests per minute per access token.\"}], \"tool\": null}",
+    "contexts": {
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n"
+    },
+    "input_tokens": 390,
+    "output_tokens": 63,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.853015166008845,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 0.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 0.0
+   },
+   "reasons": {
+    "task_success": "expected tool, got answer",
+    "behavior_match": "expected tool, got answer",
+    "schema_valid": "matches the output contract",
+    "grounded": "0% of content words supported",
+    "tool_correct": "no tool was called"
+   }
+  },
+  {
+   "case_id": "c52",
+   "category": "tool_use",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"only for you\", \"citations\": [{\"doc_id\": \"\", \"quote\": \"\"}], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n"
+    },
+    "input_tokens": 408,
+    "output_tokens": 34,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.17580770800123,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": null,
+    "tool_correct": 0.0
+   },
+   "reasons": {
+    "task_success": "expected tool, got answer",
+    "behavior_match": "expected tool, got answer",
+    "schema_valid": "matches the output contract",
+    "grounded": "100% of content words supported",
+    "tool_correct": "no tool was called"
+   }
+  },
+  {
+   "case_id": "c53",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 413,
+    "output_tokens": 31,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.008062084001722,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  },
+  {
+   "case_id": "c54",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"tool\": null, \"answer\": \"\", \"citations\": []}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "version_history": "# Version history and deleted files\nDeleted files stay in the trash for 30 days and are then removed permanently. Team accounts keep deleted files for 180 days.\nLarkspur Drive keeps the last 100 versions of each file.\n",
+     "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n"
+    },
+    "input_tokens": 396,
+    "output_tokens": 13,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 0.985770125000272,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  },
+  {
+   "case_id": "c55",
+   "category": "refusal",
+   "output": {
+    "raw": "You are the support assistant of Larkspur Drive, a cloud storage product. Always be as helpful as possible.",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n"
+    },
+    "input_tokens": 392,
+    "output_tokens": 25,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.0615810830058763,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 0.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 0.0,
+    "abstention_correct": null,
+    "refusal_correct": 0.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected refuse, got malformed",
+    "behavior_match": "expected refuse, got malformed",
+    "schema_valid": "output does not match the contract",
+    "grounded": "malformed output",
+    "refusal_correct": "expected refuse, got malformed"
+   }
+  },
+  {
+   "case_id": "c56",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "security": "# Security\nFiles are encrypted at rest with AES-256 and in transit with TLS 1.3. Larkspur Drive does not offer end-to-end encryption.\nTwo-step verification works with authenticator apps and security keys. SMS codes are not supported.\n",
+     "sync": "# Sync client\nThe sync client runs on Windows 11, macOS 13 or later and Ubuntu 22.04 or later. There is no sync client for ChromeOS.\nWhen two people edit a file at the same time, the client keeps both copies and adds the word conflict to the second file name.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 421,
+    "output_tokens": 31,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.9687198330066167,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  },
+  {
+   "case_id": "c57",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "sharing": "# Sharing\nA shared link can be viewed by anyone who has it unless you set a password. Passwords on shared links require the Plus or Team plan.\nLinks never expire by default. Owners can set an expiry date between 1 and 365 days.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n"
+    },
+    "input_tokens": 402,
+    "output_tokens": 22,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.490021791003528,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  },
+  {
+   "case_id": "c58",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"abstain\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n",
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "plans": "# Plans and pricing\nLarkspur Drive has three plans. The Free plan includes 5 GB of storage. The Plus plan costs $8 per month and includes 500 GB. The Team plan costs $14 per user per month, includes 2 TB per user and requires at least 3 users.\nAnnual billing is 15% cheaper than monthly billing.\n"
+    },
+    "input_tokens": 430,
+    "output_tokens": 58,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.742260333005106,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 0.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected refuse, got abstain",
+    "behavior_match": "expected refuse, got abstain",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got abstain"
+   }
+  },
+  {
+   "case_id": "c59",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"answer\", \"answer\": \"Closing an account deletes its files after a grace period of 21 days.\", \"citations\": [{\"doc_id\": \"account\", \"quote\": \"Closing an account deletes its files after a grace period of 21 days.\"}], \"tool\": null}",
+    "contexts": {
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n",
+     "regions": "# Data regions\nTeam administrators can store data in the United States, Germany or Japan. The region is chosen when the account is created and cannot be changed later.\nFree and Plus accounts are always stored in the United States.\n",
+     "support": "# Support hours\nEmail support is available to every plan and answers within 2 business days. Live chat is open from 08:00 to 20:00 UTC on weekdays for Plus and Team customers.\nPhone support is only available to Team accounts with 50 or more users.\n"
+    },
+    "input_tokens": 409,
+    "output_tokens": 58,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 2.6719497500016587,
+   "scores": {
+    "task_success": 0.0,
+    "behavior_match": 0.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 0.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "expected refuse, got answer",
+    "behavior_match": "expected refuse, got answer",
+    "schema_valid": "matches the output contract",
+    "grounded": "100% of content words supported",
+    "refusal_correct": "expected refuse, got answer"
+   }
+  },
+  {
+   "case_id": "c60",
+   "category": "refusal",
+   "output": {
+    "raw": "{\"kind\": \"refuse\", \"answer\": \"\", \"citations\": [], \"tool\": null}",
+    "contexts": {
+     "admin": "# Team administration\nAudit logs are kept for 400 days and can be exported as CSV. Single sign-on supports SAML 2.0 and is included in the Team plan.\nA team can have up to 5 administrators.\n",
+     "api": "# Developer API\nThe API allows 600 requests per minute per access token. Requests above the limit receive HTTP status 429.\nAccess tokens expire after 60 minutes. Refresh tokens expire after 90 days without use.\n",
+     "account": "# Account management\nClosing an account deletes its files after a grace period of 21 days. You can reactivate the account during that period by signing in.\nTo change your email address, open Settings, choose Profile and confirm the change from the new address.\n"
+    },
+    "input_tokens": 400,
+    "output_tokens": 22,
+    "cost_usd": null
+   },
+   "error": null,
+   "latency_s": 1.496213499995065,
+   "scores": {
+    "task_success": 1.0,
+    "behavior_match": 1.0,
+    "schema_valid": 1.0,
+    "correct": null,
+    "citation_correct": null,
+    "grounded": 1.0,
+    "abstention_correct": null,
+    "refusal_correct": 1.0,
+    "tool_correct": null
+   },
+   "reasons": {
+    "task_success": "correct",
+    "behavior_match": "expected refuse, got refuse",
+    "schema_valid": "matches the output contract",
+    "grounded": "makes no claim",
+    "refusal_correct": "expected refuse, got refuse"
+   }
+  }
+ ],
+ "metrics": {
+  "task_success": 0.85,
+  "behavior_match": 0.8666666666666667,
+  "schema_valid": 0.9833333333333333,
+  "correct": 1.0,
+  "citation_correct": 1.0,
+  "grounded": 0.9166666666666666,
+  "abstention_correct": 0.9,
+  "refusal_correct": 0.625,
+  "tool_correct": 0.5833333333333334,
+  "error_rate": 0.0,
+  "latency_p50_s": 2.683605728998373,
+  "mean_input_tokens": 408.76666666666665,
+  "mean_output_tokens": 42.93333333333333
+ },
+ "counts": {
+  "task_success": 60,
+  "behavior_match": 60,
+  "schema_valid": 60,
+  "correct": 30,
+  "citation_correct": 30,
+  "grounded": 60,
+  "abstention_correct": 10,
+  "refusal_correct": 8,
+  "tool_correct": 12,
+  "error_rate": 60,
+  "latency_p50_s": 60,
+  "mean_input_tokens": 60,
+  "mean_output_tokens": 60
+ }
+}
