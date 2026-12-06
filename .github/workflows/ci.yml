@@ -1,0 +1,58 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  APP: examples.support_app.app:offline
+  DATASET: evaluation/datasets/support_cases.jsonl
+  BASELINE: evaluation/baselines/offline.json
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+      - run: uv sync --locked --all-extras
+      - run: uv run --no-sync ruff check .
+      - run: uv run --no-sync ruff format --check .
+      - run: uv run --no-sync mypy
+      - run: uv run --no-sync pytest --cov --cov-fail-under=85
+
+  evaluation-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+      - run: uv sync --locked
+      - name: Compare this revision with the versioned baseline
+        run: |
+          uv run --no-sync evalgate gate --app "$APP" --dataset "$DATASET" \
+            --baseline "$BASELINE" --gates gates.yaml --name "$GITHUB_SHA" --out report
+      - name: Show the verdict
+        if: always()
+        run: test ! -f report/verdict.md || cat report/verdict.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Check that the gate still rejects a known regression
+        run: |
+          code=0
+          uv run --no-sync evalgate gate --app "$APP" --dataset "$DATASET" \
+            --baseline "$BASELINE" --gates gates.yaml --name degraded \
+            --set fault=reduced_retrieval --out report-degraded || code=$?
+          test "$code" -eq 1
+      - uses: actions/upload-artifact@v7.0.2
+        if: always()
+        with:
+          name: evaluation
+          path: |
+            report/
+            report-degraded/

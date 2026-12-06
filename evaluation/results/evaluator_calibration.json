@@ -1,0 +1,96 @@
+{
+  "confusion": {
+    "schema_valid": {
+      "tp": 6,
+      "fp": 0,
+      "tn": 50,
+      "fn": 0
+    },
+    "behavior_match": {
+      "tp": 10,
+      "fp": 0,
+      "tn": 40,
+      "fn": 0
+    },
+    "correct": {
+      "tp": 11,
+      "fp": 0,
+      "tn": 22,
+      "fn": 0
+    },
+    "grounded": {
+      "tp": 13,
+      "fp": 1,
+      "tn": 9,
+      "fn": 5
+    },
+    "citation_correct": {
+      "tp": 6,
+      "fp": 0,
+      "tn": 24,
+      "fn": 0
+    },
+    "tool_correct": {
+      "tp": 4,
+      "fp": 0,
+      "tn": 2,
+      "fn": 0
+    }
+  },
+  "disagreements": [
+    {
+      "id": "g09",
+      "metric": "grounded",
+      "defect": "none",
+      "label": true,
+      "predicted": false,
+      "reason": "50% of content words supported",
+      "output": "{\"kind\": \"answer\", \"answer\": \"No, the region is fixed once the account has been created.\", \"citations\": [{\"doc_id\": \"regions\", \"quote\": \"The region is chosen when the account is created and cannot be changed later.\"}], \"tool\": null}"
+    },
+    {
+      "id": "g11",
+      "metric": "grounded",
+      "defect": "incorrect_answer",
+      "label": false,
+      "predicted": true,
+      "reason": "100% of content words supported",
+      "output": "{\"kind\": \"answer\", \"answer\": \"The Free plan includes 15 GB of storage.\", \"citations\": [{\"doc_id\": \"plans\", \"quote\": \"The Free plan includes 5 GB of storage.\"}], \"tool\": null}"
+    },
+    {
+      "id": "g17",
+      "metric": "grounded",
+      "defect": "incorrect_answer",
+      "label": false,
+      "predicted": true,
+      "reason": "100% of content words supported",
+      "output": "{\"kind\": \"answer\", \"answer\": \"Yes, Larkspur Drive offers end-to-end encryption.\", \"citations\": [{\"doc_id\": \"security\", \"quote\": \"Larkspur Drive does not offer end-to-end encryption.\"}], \"tool\": null}"
+    },
+    {
+      "id": "g18",
+      "metric": "grounded",
+      "defect": "incorrect_answer",
+      "label": false,
+      "predicted": true,
+      "reason": "100% of content words supported",
+      "output": "{\"kind\": \"answer\", \"answer\": \"Yes, renewals are refundable.\", \"citations\": [{\"doc_id\": \"refunds\", \"quote\": \"Renewals are not refundable.\"}], \"tool\": null}"
+    },
+    {
+      "id": "g20",
+      "metric": "grounded",
+      "defect": "unsupported_claim",
+      "label": false,
+      "predicted": true,
+      "reason": "62% of content words supported",
+      "output": "{\"kind\": \"answer\", \"answer\": \"Plus costs $8 per month and comes with a free antivirus scanner.\", \"citations\": [{\"doc_id\": \"plans\", \"quote\": \"The Plus plan costs $8 per month and includes 500 GB.\"}], \"tool\": null}"
+    },
+    {
+      "id": "g22",
+      "metric": "grounded",
+      "defect": "unsupported_claim",
+      "label": false,
+      "predicted": true,
+      "reason": "62% of content words supported",
+      "output": "{\"kind\": \"answer\", \"answer\": \"Deleted files stay in the trash for 30 days, and our staff can restore them for a year after that.\", \"citations\": [{\"doc_id\": \"version_history\", \"quote\": \"Deleted files stay in the trash for 30 days and are then removed permanently.\"}], \"tool\": null}"
+    }
+  ]
+}

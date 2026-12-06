@@ -1,0 +1,11 @@
+# Used in CI with the deterministic offline application, so any drop is real.
+metrics:
+  task_success: {max_regression: 0.02, limit: 0.80}
+  schema_valid: {max_regression: 0.0, limit: 0.98}
+  correct: {max_regression: 0.04}
+  citation_correct: {max_regression: 0.04}
+  grounded: {max_regression: 0.04}
+  abstention_correct: {max_regression: 0.0}
+  refusal_correct: {max_regression: 0.0}
+  tool_correct: {max_regression: 0.0}
+  error_rate: {direction: lower, limit: 0.0}

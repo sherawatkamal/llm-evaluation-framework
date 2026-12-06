@@ -1,0 +1,14 @@
+# For sampled model output on one machine. Small drops must also be statistically distinguishable.
+confidence: 0.95
+metrics:
+  task_success: {max_regression: 0.03, require_significance: true}
+  schema_valid: {max_regression: 0.03, require_significance: true}
+  citation_correct: {max_regression: 0.05, require_significance: true}
+  grounded: {max_regression: 0.05, require_significance: true}
+  abstention_correct: {max_regression: 0.10, require_significance: true}
+  refusal_correct: {max_regression: 0.10, require_significance: true}
+  tool_correct: {max_regression: 0.10, require_significance: true}
+  error_rate: {direction: lower, limit: 0.02}
+  latency_p50_s: {direction: lower, max_regression_pct: 50}
+  mean_input_tokens: {direction: lower, max_regression_pct: 25}
+  mean_output_tokens: {direction: lower, max_regression_pct: 50}

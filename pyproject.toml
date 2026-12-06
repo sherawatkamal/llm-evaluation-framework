@@ -1,0 +1,60 @@
+[project]
+name = "llm-evaluation-framework"
+version = "0.1.0"
+description = "Regression gate for LLM applications: deterministic checks, calibrated judge, paired statistics, CI"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "httpx>=0.28",
+  "pydantic>=2.11",
+  "pyyaml>=6",
+]
+
+[project.optional-dependencies]
+judge = ["deepeval>=4.3"]
+tracking = ["mlflow>=3.18"]
+eval = ["matplotlib>=3.10"]
+
+[project.scripts]
+evalgate = "evalgate.cli:main"
+
+[dependency-groups]
+dev = ["mypy>=1.18", "pytest>=8.4", "pytest-cov>=7", "ruff>=0.14", "types-pyyaml>=6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/evalgate"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests", "evaluation", "."]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "SIM", "RUF"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106"]
+"src/evalgate/evaluators.py" = ["SIM905"]
+"examples/**" = ["SIM905"]
+
+[tool.mypy]
+strict = true
+plugins = ["pydantic.mypy"]
+packages = ["evalgate"]
+
+[[tool.mypy.overrides]]
+module = ["mlflow.*", "deepeval.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.coverage.run]
+source = ["evalgate"]
+branch = true
