@@ -48,7 +48,7 @@ Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 ## Install
 
 ```bash
-uv sync --all-extras        # extras: judge (DeepEval), tracking (MLflow)
+uv sync --all-extras        # extras: judge (DeepEval), tracking (MLflow), ui (Streamlit)
 ```
 
 ## Configuration
@@ -58,10 +58,16 @@ uv sync --all-extras        # extras: judge (DeepEval), tracking (MLflow)
 ## Quick start
 
 ```bash
-make check             # lint, types, 82 tests (95% coverage)
+make check             # lint, types, 83 tests
 make gate              # gate the offline example application against its baseline: PASS, exit 0
 make demo-regression   # inject a fault: FAIL, exit 1
 ```
+
+## Demo
+
+`make ui` opens a viewer that compares any two saved runs under a gate file, without model calls. It shows the verdict, each metric with its sign-test p-value, and every newly failing case with both outputs side by side.
+
+![Run viewer showing the rejected regression](assets/ui.png)
 
 ## Usage
 

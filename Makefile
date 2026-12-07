@@ -2,7 +2,7 @@ UV ?= uv
 EVAL = --app examples.support_app.app:offline --dataset evaluation/datasets/support_cases.jsonl
 EXPERIMENT = PYTHONPATH=. $(UV) run python evaluation/scripts/run_experiments.py
 
-.PHONY: install check baseline gate demo-regression calibrate experiments-offline experiments-llm summarize
+.PHONY: install check baseline gate demo-regression calibrate experiments-offline experiments-llm summarize ui
 
 install:
 	$(UV) sync --all-extras
@@ -34,3 +34,6 @@ experiments-llm: # about 700 model calls; needs EVALGATE_MODEL and EVALGATE_BASE
 
 summarize:
 	$(EXPERIMENT) summarize
+
+ui: # compare saved runs in the browser; no model calls
+	$(UV) run streamlit run app/streamlit_app.py
